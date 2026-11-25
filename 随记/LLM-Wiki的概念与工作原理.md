@@ -5,7 +5,6 @@ tags:
   - AI知识管理
   - LLM-Wiki
   - 知识图谱
-  - Obsidian
   - Markdown
 status: SVG内嵌版-已核对编码
 updated: 2026-11-22
