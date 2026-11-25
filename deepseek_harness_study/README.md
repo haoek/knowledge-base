@@ -12,7 +12,7 @@ tags:
 
 [当前学习进度与下一节](00-学习导航与进度.md)
 
-学习目录固定为：`C:\学习笔记\obsidian知识库\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
+学习目录固定为：`C:\Personal_Projects\knowledge-base\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
 
 ## 课程定位与学习背景
 

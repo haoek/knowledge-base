@@ -1,7 +1,7 @@
 # DeepSeek Harness 完整课程规划恢复资料
 
 整理日期：2026-11-15（北京时间）  
-知识库根目录：`C:\学习笔记\obsidian知识库\deepseek_harness_study`  
+知识库根目录：`C:\Personal_Projects\knowledge-base\deepseek_harness_study`  
 用途：供另一个 ChatGPT 教学会话依据本地现存证据恢复课程，不代替原导航，不建立新课程。
 
 ## 一、先给接续教学会话的关键事实
@@ -31,7 +31,7 @@
 
 #### 总体用途原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\README.md`（第 9—11 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\README.md`（第 9—11 行）
 
 ````markdown
 # DeepSeek Harness 仓库规范学习
@@ -41,7 +41,7 @@
 
 #### 课程研究范围原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 30—34 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 30—34 行）
 
 ````markdown
 ### 开发例子：一个假设的待办清单项目
@@ -57,7 +57,7 @@
 
 #### 真实案例与虚构示例的来源约定
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 19—19 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 19—19 行）
 
 ````markdown
 > **例子来源约定**：标为“真实仓库”的路径、文件标题和规则，来自 DeepSeek Harness 的固定 Git 提交 `fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159`；标为“虚构示例”的“好记”笔记软件，是为了帮助理解而设计的教学案例，不代表 DeepSeek Harness 真有这些文件或规范。文中从仓库根目录开始写完整路径，避免只写 `docs/` 或 `README.md` 而不知所指。
@@ -65,7 +65,7 @@
 
 #### 第四章对读者与真实仓库的说明
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`（第 15—18 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`（第 15—18 行）
 
 ````markdown
 > **课程**：DeepSeek Harness 工程学习课程 · 第四章《工程配置》  
@@ -91,7 +91,7 @@
 
 #### 自然语言指挥开发的用途
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 190—196 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 190—196 行）
 
 ````markdown
 ### 3.6 这一节对“纯自然语言开发”有什么帮助？
@@ -105,7 +105,7 @@
 
 #### 指挥 Codex 开发软件的实际帮助
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 836—846 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 836—846 行）
 
 ````markdown
 ## 对你将来指挥 Codex 开发软件的实际帮助
@@ -123,7 +123,7 @@
 
 #### 管理 AI 开发流程与结果验证
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 1261—1269 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 1261—1269 行）
 
 ````markdown
 ### 6.7 复习时可以这样判断
@@ -143,7 +143,7 @@
 
 #### 当前规则中的学习方式与深度
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\AGENTS.md`（第 5—8 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\AGENTS.md`（第 5—8 行）
 
 ````markdown
 ## 每次开始前
@@ -154,7 +154,7 @@
 
 #### 早期根 README 保存的完整教学方式段落
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak`（第 49—59 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak`（第 49—59 行）
 
 ````markdown
 ## 以后怎样教学和维护
@@ -192,7 +192,7 @@
 
 #### 当前整体进度原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`（第 11—27 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`（第 11—27 行）
 
 ````markdown
 **当前：第四章「工程配置」第1、2节课堂学习已完成，正式笔记已同步；本章仍在学习中，后续小节尚未正式开始，具体标题与顺序待安排。**
@@ -220,15 +220,15 @@
 
 ### 5.1 第01章：仓库全貌
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`
 
 **状态：学习中。** 第1、2节已学习；第3、4、6节课堂完成且同步；第5节为基础学习完成，可继续补充；第7节待学习。  
 **节数：**完整总节数未找到明确记录；已记录第1—6节，另有第7节待学习标题。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\README.md`（第 15—20 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\README.md`（第 15—20 行）
 
 ````markdown
 ## 学习目标
@@ -251,13 +251,13 @@
 #### 1.1 第1节：仓库、根目录、Git、GitHub 基础
 
 教材正文标题原文：第1节：仓库、根目录、Git、GitHub 基础  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 13—35 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 13—35 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**仓库、根目录、Git 与 GitHub 的含义和分工；本地版本历史与在线托管的区别。
 
 **学习目标的记录情况：**未找到独立列出的本节目标清单；本章 README 明确要求“区分仓库、根目录、Git 和 GitHub”。下列为本节核心原文。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 15—22 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 15—22 行）
 
 ````markdown
 **核心：仓库是带有项目文件和版本记录的整体；根目录是它最外面一层；Git 负责记录版本，GitHub 可以托管并协作管理这些记录。**
@@ -270,18 +270,18 @@
 | GitHub | 提供仓库存放和团队协作功能的在线服务 | 可作为远端仓库所在地，供人查看和协作；与本地 Git 是两件不同事物 |
 ````
 
-**现有学习／检查记录：**已学习；用户选 B，正确。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习；用户选 B，正确。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.2 第2节：修改、Commit、Push 的区别
 
 教材正文标题原文：第2节：修改文件、本地提交 Commit、推送 Push  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 36—91 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 36—91 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**修改并保存文件、本地 Commit、向远端 Push 的区别；三者形成的结果和先后关系。
 
 **学习目标的记录情况：**未找到独立列出的本节目标清单；本章 README 明确要求“区分修改文件、本地提交 Commit 和推送 Push”。下列为本节核心原文。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 36—42 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 36—42 行）
 
 ````markdown
 ## 第2节：修改文件、本地提交 Commit、推送 Push
@@ -293,18 +293,18 @@
 - **推送 Push**：把已提交的相关记录发送到远端仓库；远端可以在 GitHub，也可以在其他服务。只有推送成功且查看对应位置，才能确认远端收到相关记录。
 ````
 
-**现有学习／检查记录：**已学习；用户选 B，正确。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习；用户选 B，正确。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.3 第3节：仓库根目录的不同文件和文件夹为何分类
 
 教材正文标题原文：第 3 节：为什么一个软件仓库需要不同的目录和文件？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 92—199 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 92—199 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**按职责组织文件和目录；简化笔记项目与真实仓库对照；目录越多不等于规范；通过目录职责核对 Codex 新增内容的位置。
 
 **学习目标的记录情况：**未找到独立列出的本节目标清单；章目标为逐步理解根目录文件为何分类。本节明确记录了对自然语言开发的帮助，原文如下。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 190—196 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 190—196 行）
 
 ````markdown
 ### 3.6 这一节对“纯自然语言开发”有什么帮助？
@@ -316,12 +316,12 @@
 这条要求的作用，是让你不读业务源码，也能判断 **Codex 是否把新内容放到了合理的位置**。
 ````
 
-**现有学习／检查记录：**课堂学习完成、笔记已同步；原稿记录已理解；作答明细未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成、笔记已同步；原稿记录已理解；作答明细未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.4 第4节：packages 与 src
 
 教材正文标题原文：第 4 节：`packages/` 和 `src/` 到底有什么区别？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 200—320 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 200—320 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**src 与 source code；项目扩大时的软件包拆分；packages 与包内 src 可以同时存在；真实软件包示例和何时需要拆包。
 
@@ -335,12 +335,12 @@
 - 4.4 DeepSeek Harness 的真实例子
 - 4.5 什么时候应该使用 `packages/`？
 
-**现有学习／检查记录：**课堂学习完成、笔记已同步；原稿记录已理解；作答明细未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成、笔记已同步；原稿记录已理解；作答明细未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.5 第5节：配置文件、包名、发布与 Workspace
 
 教材正文标题原文：第 5 节：配置文件、包名、发布和 Workspace（工作区）  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 321—849 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 321—849 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**配置文件由工具读取；JSON/YAML；package.json、包名与目录名；发布到注册中心与公开 GitHub 代码的区别；Workspace 成员、依赖和边界。
 
@@ -375,30 +375,30 @@
 - 练习 10：三个相似写法，分别回答什么问题？
 - 练习 11：DeepSeek Harness 使用 pnpm 11 时先看哪个文件？
 
-**现有学习／检查记录：**基础学习完成、笔记已同步，可继续补充；原稿记录完成基础检查；教材11道练习尚未作答。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**基础学习完成、笔记已同步，可继续补充；原稿记录完成基础检查；教材11道练习尚未作答。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.6 第 6 节：文档、配置、脚本有什么区别？一款 Windows 软件怎样从源代码变成安装程序？
 
 教材正文标题原文：第 6 节：文档、配置、脚本有什么区别？一款 Windows 软件怎样从源代码变成安装程序？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 850—1291 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 850—1291 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**文档、配置、脚本的职责；配置与脚本配合；Build、应用整理、安装包制作、安装与测试的区别；Windows 软件从代码到安装程序的过程。
 
 **学习目标的记录情况：**本节导语明确写出要理解的对象和过程，保留原文如下。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md`（第 852—852 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md`（第 852—852 行）
 
 ````markdown
 > 本节属于**第一章：仓库全貌**。在这一节里，我们暂时不研究复杂的业务源码，而是从“一个文件究竟由谁读取、用来干什么”出发，理解 `README.md`、`package.json`、`scripts/build.ts` 等文件的分工，以及从 Codex 写代码到用户双击 EXE 安装软件的完整过程。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；未新增逐题作答记录。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；未新增逐题作答记录。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 1.7 总导航中的待学习小节
 
 标题原文：**构建、测试和检查之间的关系**。该标题在总导航中明确列为第01章第7节，状态为“待学习”，不是第四章第三节。主要内容除标题外、独立学习目标、授课教材和实际作答：**未找到明确记录**。不能因此宣布第一章总共七节。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`（第 39—39 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`（第 39—39 行）
 
 ````markdown
 | 第01章·第7节 | 构建、测试和检查之间的关系 | 待学习 | 尚未出题、尚未作答 | 用户指定的下一节 |
@@ -406,15 +406,15 @@
 
 ### 5.2 第02章：AI规则体系
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`
 
 **状态：已完成。** 六节全部学习完成、笔记已同步。  
 **节数：**6节（导航明确写全部六节完成）。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\README.md`（第 15—20 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\README.md`（第 15—20 行）
 
 ````markdown
 ## 学习目标
@@ -436,13 +436,13 @@
 #### 2.1 第1节：为什么 AI Agent 需要规则？
 
 教材正文标题原文：第 1 节：为什么 AI Agent 需要规则？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 13—351 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 13—351 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**当前任务与长期规则；AGENTS.md 是文本指令而非自动程序；根目录与专项规则；真实规则案例；规则不能替代验证。
 
 **学习目标的记录情况：**原文以“本节要解决什么问题”说明学习方向。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 15—21 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 15—21 行）
 
 ````markdown
 ### 1. 本节要解决什么问题
@@ -454,69 +454,69 @@
 本节先理解“规则为什么存在”，认识真实项目中不同目录的 `AGENTS.md` 大致会写什么。下一节再详细研究 Codex 如何发现、读取和组合规则文件。
 ````
 
-**现有学习／检查记录：**已学习、笔记已同步；教材含5道练习与参考答案；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习、笔记已同步；教材含5道练习与参考答案；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 2.2 第2节：Codex 怎样找到、读取和使用 AGENTS.md？
 
 教材正文标题原文：第 2 节：Codex 怎样找到、读取和使用 AGENTS.md？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 352—649 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 352—649 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**工作目录和项目根目录；规则发现路径；用户级与目录级规则；AGENTS.override.md；规则怎样进入上下文、何时加载及如何核实。
 
 **学习目标的记录情况：**原文明确列出本节目标。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 354—354 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 354—354 行）
 
 ````markdown
 > 本节目标：理解工作目录、项目根目录、规则发现路径、多层规则、同目录覆盖文件与规则加载时机。学完后，能解释 Codex 为什么会读取某份 `AGENTS.md`，也能识别哪些规则**尚未被自动加载**。
 ````
 
-**现有学习／检查记录：**已学习、笔记已同步；教材含4道自测与答案解释；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习、笔记已同步；教材含4道自测与答案解释；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 2.3 第3节：多层 AGENTS.md 的作用范围与冲突处理
 
 教材正文标题原文：第 3 节：多层 AGENTS.md 的作用范围与冲突处理  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 650—961 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 650—961 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**根规则与子目录规则的适用范围；补充与真正冲突的区别；更具体规则、同目录覆盖文件与更高层指令的不同关系。
 
 **学习目标的记录情况：**原文以本节重点说明所需理解内容。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 652—652 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 652—652 行）
 
 ````markdown
 > 本节是系统学习资料，重点理解规则如何同时适用于某个文件、什么时候互相补充、什么时候才需要解决冲突。阅读本节无需编程基础。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含3道理解练习及参考答案；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含3道理解练习及参考答案；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 2.4 第4节：不同 AI Agent 的规则文件有什么区别？
 
 教材正文标题原文：第 4 节：不同 AI Agent 的规则文件有什么区别？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 962—1259 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 962—1259 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**模型与 Agent 运行工具的区别；Codex、Claude Code、Cursor 规则入口；AGENTS.md 与 CLAUDE.md；符号链接、导入和跨工具共享规则的验证。
 
 **学习目标的记录情况：**未找到单列的本节学习目标清单；原文保留了明确的“本节主线”，如下。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 964—964 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 964—964 行）
 
 ````markdown
 > 本节主线：为什么 Codex、Claude Code 和 Cursor 对项目规则文件的识别方式不完全一样？同一个项目怎样让不同 Agent 共享规则？尤其是根目录 `CLAUDE.md` 链接到 `AGENTS.md` 时，子目录的 `AGENTS.md` 怎么处理？
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道理解检查及参考答案；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道理解检查及参考答案；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 2.5 第5节：怎样编写一份真正有效的 `AGENTS.md`？
 
 教材正文标题原文：第 5 节：怎样编写一份真正有效的 `AGENTS.md`？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1260—1630 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1260—1630 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**把模糊愿望改成具体行动与可验证结果；规则适用场景、合理范围和分层；真实规则与虚构示例；规则和强制检查的边界。
 
 **学习目标的记录情况：**未找到单列的本节目标清单；原文通过“本节要解决的问题”和总结说明学习方向。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1262—1264 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1262—1264 行）
 
 ````markdown
 前四节，我们已经认识了 AI 规则的用途、`AGENTS.md` 的发现机制、根目录与子目录规则的关系，以及 Codex、Claude Code 等工具在规则文件方面的区别。本节要解决一个更实际的问题：**知道规则文件在哪里之后，究竟应该往里面写什么，才能帮助 AI 更可靠地完成开发任务？**
@@ -524,7 +524,7 @@
 本节有两个贯穿始终的例子：一是 GitHub 真实仓库 **DeepSeek Harness** 的规则文件；二是为了教学而假设存在的 Windows 笔记软件 **「好记」**。它们不是同一个项目。凡是「好记」的示例，均为教学拟定；凡是提到 DeepSeek Harness 的实际规则，均给出从仓库根目录开始的完整路径及对应的固定版本链接。
 ````
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1590—1601 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1590—1601 行）
 
 ````markdown
 ### 十一、本节总结
@@ -541,36 +541,36 @@
 你今后不必一开始就写出一份很长的 `AGENTS.md`。可以先让 Codex 根据仓库实际情况提出简明的规则草案，再逐条检查是否有根据、是否容易执行，并通过后续任务持续验证它们是否有效。
 ````
 
-**现有学习／检查记录：**已学习、笔记已同步；教材含4道理解检查和1道思考题；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习、笔记已同步；教材含4道理解检查和1道思考题；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 2.6 第6节：如何验证和维护 AI 规则？
 
 教材正文标题原文：第 6 节：如何验证和维护 AI 规则？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1631—1976 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1631—1976 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**分别验证规则文件存在、规则被加载、规则被实际遵守；检查修改和执行证据；定位未生效原因；随项目维护规则与技术强制检查的区别。
 
 **学习目标的记录情况：**原文明确列出本节学习目标。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1633—1633 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1633—1633 行）
 
 ````markdown
 > 本节属于《DeepSeek Harness 仓库规范学习》第二章《AI 规则体系》。学习目标：能够分清**规则存在、规则被加载、规则实际执行**三件事；会为规则设计可核实的验证步骤；理解为何规则需要随项目一起维护，以及规则与技术层面的强制检查有什么区别。
 ````
 
-**现有学习／检查记录：**课堂学习完成、笔记已同步；未新增逐题作答记录。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成、笔记已同步；未新增逐题作答记录。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 ### 5.3 第03章：文档规范
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`
 
 **状态：已完成。** 六节全部学完，正式笔记已验证同步。  
 **节数：**6节（导航明确写六节全部学完）。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\README.md`（第 15—20 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\README.md`（第 15—20 行）
 
 ````markdown
 ## 学习目标
@@ -592,13 +592,13 @@
 #### 3.1 第1节：为什么软件项目需要文档？README 和 docs 如何分工？
 
 教材正文标题原文：第 1 节：为什么软件项目需要文档？README 和 docs 如何分工？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 13—594 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 13—594 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**项目入口 README 与 docs；架构、开发指南和测试规范；README 与 AGENTS 的不同读者；教程、参考文档及文档链接。
 
 **学习目标的记录情况：**原文明确说明完成本节后应能够解释的问题。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 15—19 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 15—19 行）
 
 ````markdown
 我们已经知道，程序源代码决定软件怎样运行，`AGENTS.md` 等规则文件可以指导 AI 开发工具怎样工作。这一节要认识另一类非常重要的文件：**面向阅读者的项目文档**。
@@ -608,35 +608,35 @@
 > **例子来源约定**：标为“真实仓库”的路径、文件标题和规则，来自 DeepSeek Harness 的固定 Git 提交 `fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159`；标为“虚构示例”的“好记”笔记软件，是为了帮助理解而设计的教学案例，不代表 DeepSeek Harness 真有这些文件或规范。文中从仓库根目录开始写完整路径，避免只写 `docs/` 或 `README.md` 而不知所指。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；尚未提供作答记录。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；尚未提供作答记录。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 3.2 第2节：大型仓库的文档怎样分层？知识应该放在哪里？
 
 教材正文标题原文：第 2 节：大型仓库的文档怎样分层？知识应该放在哪里？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 595—983 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 595—983 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**项目、分组、具体软件包及子系统的文档分层；一项事实的主要归属；通过链接减少重复；为新知识选择位置。
 
 **学习目标的记录情况：**原文明确列出本节目标。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 597—597 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 597—597 行）
 
 ````markdown
 > **本节目标：** 理解为什么大型软件项目会有多层 `README.md`；学会区分「项目介绍」「模块分组说明」「具体软件包契约」「系统级架构」「子系统参考」；掌握「一项事实有一个主要归属位置」的文档组织原则；能为新知识选择适当的文档位置，并通过链接避免重复维护。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道练习及参考答案；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道练习及参考答案；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 3.3 第3节：教程（Tutorial）与参考文档（Reference）应该怎样编写？
 
 教材正文标题原文：第 3 节：教程（Tutorial）与参考文档（Reference）应该怎样编写？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 984—1606 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 984—1606 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**教程和参考文档的读者、目的、结构；前置条件、操作、预期结果、验证；命令参数参考；真实 development、Cookbook 和软件包 README。
 
 **学习目标的记录情况：**原文有完整的六项学习目标，逐字保留。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 988—997 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 988—997 行）
 
 ````markdown
 ### 一、学习目标
@@ -651,18 +651,18 @@
 6. 知道何时需要拆分教程与参考资料，以及如何在两者之间建立链接而不复制所有内容。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道复习题及答案解释；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道复习题及答案解释；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 3.4 第4节：Markdown 文档的基本写法与格式规范
 
 教材正文标题原文：第 4 节：Markdown 文档的基本写法与格式规范  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 1607—2304 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 1607—2304 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**Markdown、标记语言、原始文本与渲染；标题、列表、引用、代码、表格、链接和图片；跨工具显示与仓库额外格式要求。
 
 **学习目标的记录情况：**原文有完整的六项能力目标，逐字保留。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 1613—1624 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 1613—1624 行）
 
 ````markdown
 ### 一、学完这一节，你能够做什么？
@@ -679,18 +679,18 @@
 这一节着重认识 Markdown 的基本写法；下一节将专门深入研究链接、图片、跨目录路径与迁移问题。
 ````
 
-**现有学习／检查记录：**已学习、笔记已同步；教材含4道复习题及答案解析；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**已学习、笔记已同步；教材含4道复习题及答案解析；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 3.5 第5节：Markdown 链接、图片与相对路径的深入理解
 
 教材正文标题原文：第 5 节：Markdown 链接、图片与相对路径的深入理解  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 2305—2781 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 2305—2781 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**相对路径 ./、../；链接与图片嵌入；移动文件引起链接失效；标准 Markdown 与 Wikilink；跨阅读器兼容性及实际验证。
 
 **学习目标的记录情况：**原文明确列出本节学习目标。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 2307—2309 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 2307—2309 行）
 
 ````markdown
 > 本节学习目标：能够独立判断 Markdown 链接和图片的目标位置；理解 `./`、`../`、文件移动与链接失效的关系；分清标准 Markdown 与 Obsidian Wikilink 的差异；知道怎样在 GitHub、Cursor、Obsidian 之间尽量保持文档可用。
@@ -698,18 +698,18 @@
 本教材以 DeepSeek Harness 仓库的指定版本作为真实项目案例，并采用虚构的“好记”项目解释概念。下文凡是“好记”项目路径均为**教学假设**，并非 DeepSeek Harness 的实际文件；涉及 DeepSeek Harness 的文件与链接均指向其固定提交 `fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159`。技术行为以对应阅读器与项目设置为准。
 ````
 
-**现有学习／检查记录：**课堂学习完成、笔记已同步；教材含4道练习及答案解释；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成、笔记已同步；教材含4道练习及答案解释；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 3.6 第6节：文档质量检查与自动化验证
 
 教材正文标题原文：第 6 节：文档质量检查与自动化验证  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 2782—3313 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 2782—3313 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**文档检查脚本；链接与图片、段落物理换行、Mermaid、TypeScript 示例和字数检查；package.json 与脚本入口；自动检查的能力和局限。
 
 **学习目标的记录情况：**原文明确列出本节学习目标。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md`（第 2784—2788 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md`（第 2784—2788 行）
 
 ````markdown
 > **学习目标**：理解为什么“文档可以打开”不等于“文档正确”；认识 DeepSeek Harness 的真实 Markdown 检查脚本；理解 `package.json`、`pnpm run` 和脚本之间的关系；学会根据检查结果判断和修复文档问题，并知道自动检查的局限。
@@ -719,19 +719,19 @@
 > **案例标记**：标有“真实仓库”的路径、脚本名称和配置来自上述提交；标有“虚构好记项目”的文件、示例报错和教学实验是用于理解的示例，并非实际执行记录。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道理解检查及详细答案；实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；教材含4道理解检查及详细答案；实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 ### 5.4 第04章：工程配置
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`
 
 **状态：学习中。** 第1、2节课堂完成且同步；后续小节未正式开始，标题与顺序待安排。  
 **节数：**完整总节数未找到明确记录；已记录第1、2节。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\README.md`（第 15—20 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\README.md`（第 15—20 行）
 
 ````markdown
 ## 学习目标
@@ -749,13 +749,13 @@
 #### 4.1 第1节：`package.json` 是什么？Node.js、npm、pnpm、依赖与 Workspace 的完整关系
 
 教材正文标题原文：第 1 节：`package.json` 是什么？Node.js、npm、pnpm、依赖与 Workspace 的完整关系  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`（第 13—635 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`（第 13—635 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**JS/TS、Node.js、V8、npm/pnpm 的角色；package.json 主要字段；开发依赖和运行依赖；共享存储、安装步骤和文件系统链接；直接/间接依赖与 Workspace。
 
 **学习目标的记录情况：**原文有完整学习目标列表，逐字保留。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`（第 20—31 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`（第 20—31 行）
 
 ````markdown
 ### 学习目标
@@ -772,18 +772,18 @@
 - `pnpm-workspace.yaml` 为什么是把多个软件包纳入**一个 Workspace**，而不是配置几条路径就创建几个 Workspace。
 ````
 
-**现有学习／检查记录：**课堂学习完成，笔记已同步；[课堂纠错记录](#%E7%AC%AC%E5%9B%9B%E7%AB%A0%E7%AC%AC1%E8%8A%82%E8%AF%BE%E5%A0%82%E7%AD%94%E9%A2%98%E8%AE%B0%E5%BD%95)；8道复习题实际作答未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习完成，笔记已同步；[课堂纠错记录](#%E7%AC%AC%E5%9B%9B%E7%AB%A0%E7%AC%AC1%E8%8A%82%E8%AF%BE%E5%A0%82%E7%AD%94%E9%A2%98%E8%AE%B0%E5%BD%95)；8道复习题实际作答未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 #### 4.2 第2节：`pnpm-lock.yaml` 是什么？为什么需要锁文件？
 
 教材正文标题原文：第 2 节：`pnpm-lock.yaml` 是什么？为什么需要锁文件？  
-教材来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`（第 636—1507 行；该范围可能含复习及共享说明）。
+教材来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`（第 636—1507 行；该范围可能含复习及共享说明）。
 
 **主要学习内容（依据现有教材摘述）：**依赖要求、依赖解析结果与安装文件；版本范围和间接依赖；锁文件生成与更新；团队协作与 Git 历史；普通安装、冻结安装以及 Workspace 共享锁文件。
 
 **学习目标的记录情况：**未找到单列的本节学习目标清单；原文有明确的本节主题说明，逐字保留。
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md`（第 638—640 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md`（第 638—640 行）
 
 ````markdown
 > 本节围绕 **依赖要求、依赖解析结果和实际安装文件** 三个不同层次，理解锁文件的用途、生成与更新、直接依赖和间接依赖、团队协作、冻结安装，以及 pnpm Workspace 的共享锁文件。
@@ -791,19 +791,19 @@
 > **真实仓库参考版本**：`deepseek-ai/deepseek-harness`，Git 提交 [`fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159`](https://github.com/deepseek-ai/deepseek-harness/tree/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159)。文中标注为“真实仓库”的内容以该固定提交为准；“好记（Haoji）”“note-parser”“package-a”“package-b”均为虚构教学项目或示意包名，不代表真实 DeepSeek Harness 的配置。
 ````
 
-**现有学习／检查记录：**课堂学习已完成，正式笔记已同步；教材含7道选择题及答案解析；实际作答记录未提供。来源：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
+**现有学习／检查记录：**课堂学习已完成，正式笔记已同步；教材含7道选择题及答案解析；实际作答记录未提供。来源：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`中对应小节行。
 
 ### 5.5 第05章：质量保障
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\笔记.md`
 
 **状态：未开始。** 尚无授课和实际作答记录。  
 **节数：**未找到明确记录。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\README.md`（第 21—28 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\README.md`（第 21—28 行）
 
 ````markdown
 ## 学习目标
@@ -819,7 +819,7 @@
 
 #### 本章待学习概念原文（不等于分节规划）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\笔记.md`（第 24—33 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\笔记.md`（第 24—33 行）
 
 ````markdown
 ## 术语解释与待补充概念
@@ -836,15 +836,15 @@
 
 ### 5.6 第06章：GitHub 与 CI/CD
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\笔记.md`
 
 **状态：未开始。** 尚无授课和实际作答记录。  
 **节数：**未找到明确记录。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\README.md`（第 21—28 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\README.md`（第 21—28 行）
 
 ````markdown
 ## 学习目标
@@ -860,7 +860,7 @@
 
 #### 本章待学习概念原文（不等于分节规划）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\笔记.md`（第 24—34 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\笔记.md`（第 24—34 行）
 
 ````markdown
 ## 术语解释与待补充概念
@@ -878,15 +878,15 @@
 
 ### 5.7 第07章：Git协作规范
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\笔记.md`
 
 **状态：未开始。** 尚无授课和实际作答记录。  
 **节数：**未找到明确记录。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\README.md`（第 21—28 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\README.md`（第 21—28 行）
 
 ````markdown
 ## 学习目标
@@ -902,7 +902,7 @@
 
 #### 本章待学习概念原文（不等于分节规划）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\笔记.md`（第 24—34 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\笔记.md`（第 24—34 行）
 
 ````markdown
 ## 术语解释与待补充概念
@@ -920,15 +920,15 @@
 
 ### 5.8 第08章：AI自主管理机制
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\笔记.md`
 
 **状态：未开始。** 尚无授课和实际作答记录。  
 **节数：**未找到明确记录。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\README.md`（第 21—28 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\README.md`（第 21—28 行）
 
 ````markdown
 ## 学习目标
@@ -944,7 +944,7 @@
 
 #### 本章待学习概念原文（不等于分节规划）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\笔记.md`（第 24—34 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\笔记.md`（第 24—34 行）
 
 ````markdown
 ## 术语解释与待补充概念
@@ -962,15 +962,15 @@
 
 ### 5.9 第09章：综合实战
 
-章节 README：`C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\README.md`  
-章节笔记：`C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\笔记.md`
+章节 README：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\README.md`  
+章节笔记：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\笔记.md`
 
 **状态：未开始。** 尚无授课和实际作答记录。  
 **节数：**未找到明确记录。
 
 #### 本章学习目标原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\README.md`（第 21—28 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\README.md`（第 21—28 行）
 
 ````markdown
 ## 学习目标
@@ -986,7 +986,7 @@
 
 #### 本章待学习概念原文（不等于分节规划）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\笔记.md`（第 24—33 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\笔记.md`（第 24—33 行）
 
 ````markdown
 ## 术语解释与待补充概念
@@ -1014,7 +1014,7 @@
 
 #### 当前导航的直接证据
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`（第 65—65 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`（第 65—65 行）
 
 ````markdown
 **后续学习**：第四章后续小节尚未正式开始；具体标题与顺序待学习安排确定。
@@ -1022,7 +1022,7 @@
 
 #### 第四章开始前的安排记录
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\README.md.bak`（第 14—18 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\README.md.bak`（第 14—18 行）
 
 ````markdown
 ## 当前状态与进度
@@ -1034,7 +1034,7 @@
 
 #### 第四章原有待补概念及其性质
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\笔记.md.bak`（第 20—34 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\笔记.md.bak`（第 20—34 行）
 
 ````markdown
 ## 学习记录与理解检查
@@ -1069,7 +1069,7 @@
 
 #### 最近第四章备份与当前进度的对照证据
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第02节归档前-184835\00-学习导航与进度.md.bak`（第 11—13 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第02节归档前-184835\00-学习导航与进度.md.bak`（第 11—13 行）
 
 ````markdown
 **当前：第四章「工程配置」第1节课堂学习完成、笔记已同步；第2节《pnpm-lock.yaml 是什么？为什么需要锁文件？》正在学习。**
@@ -1101,17 +1101,17 @@
 
 下列路径由根 README 的旧资料入口提供；本次在指定知识库范围内未找到对应文件，也未在范围外搜寻。文件名称只能说明曾被引用，不能当作已读原文证据。
 
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\00-阅读说明.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\01-学习笔记.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\02-工程文件清单.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\03-规范模板.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\04-Codex自然语言指令.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\05-仓库验收清单.md`
-- `C:\学习笔记\obsidian知识库\deepseek_harness_study\DeepSeek-Harness-第一课\06-工程管理手册.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\00-阅读说明.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\01-学习笔记.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\02-工程文件清单.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\03-规范模板.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\04-Codex自然语言指令.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\05-仓库验收清单.md`
+- `C:\Personal_Projects\knowledge-base\deepseek_harness_study\DeepSeek-Harness-第一课\06-工程管理手册.md`
 
 #### 旧资料入口原文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\README.md`（第 54—60 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\README.md`（第 54—60 行）
 
 ````markdown
 ## 教材原稿与旧资料入口
@@ -1129,7 +1129,7 @@
 
 ### 00-学习导航与进度.md（完整原文）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md`（全文）
 
 ````markdown
 ---
@@ -1282,7 +1282,7 @@ deepseek_harness_study/
 
 ### 01-仓库全貌 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\README.md`（全文）
 
 ````markdown
 ---
@@ -1319,7 +1319,7 @@ tags:
 
 ### 02-AI规则体系 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\README.md`（全文）
 
 ````markdown
 ---
@@ -1356,7 +1356,7 @@ tags:
 
 ### 03-文档规范 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\README.md`（全文）
 
 ````markdown
 ---
@@ -1393,7 +1393,7 @@ tags:
 
 ### 04-工程配置 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\README.md`（全文）
 
 ````markdown
 ---
@@ -1426,7 +1426,7 @@ tags:
 
 ### 05-质量保障 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\README.md`（全文）
 
 ````markdown
 ---
@@ -1479,7 +1479,7 @@ status: 未开始
 
 ### 06-GitHub-CI-CD / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\README.md`（全文）
 
 ````markdown
 ---
@@ -1532,7 +1532,7 @@ status: 未开始
 
 ### 07-Git协作规范 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\README.md`（全文）
 
 ````markdown
 ---
@@ -1585,7 +1585,7 @@ status: 未开始
 
 ### 08-AI自主管理机制 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\README.md`（全文）
 
 ````markdown
 ---
@@ -1638,7 +1638,7 @@ status: 未开始
 
 ### 09-综合实战 / README.md
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\README.md`（全文）
 
 ````markdown
 ---
@@ -1693,7 +1693,7 @@ status: 未开始
 
 ### 当前根 README 全文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\README.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\README.md`（全文）
 
 ````markdown
 ---
@@ -1710,7 +1710,7 @@ tags:
 
 [当前学习进度与下一节](00-学习导航与进度.md)
 
-学习目录固定为：`C:\学习笔记\obsidian知识库\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
+学习目录固定为：`C:\Personal_Projects\knowledge-base\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
 
 ## 从哪里开始
 
@@ -1760,7 +1760,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 ### 当前学习库维护规则全文
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\AGENTS.md`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\AGENTS.md`（全文）
 
 ````markdown
 # DeepSeek Harness 学习库维护规则
@@ -1771,7 +1771,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 - 读取 `00-学习导航与进度.md`、当前章节 `README.md` 和 `笔记.md`，确认学到哪里；先查重，再补充。
 - 九章顺序以导航为准。用户偏好简体中文、零基础、生活例子与开发例子、真实截图配合图解、简短理解检查；工程配置可逐行解释，不读业务源码。
-- 本库固定位置为 `C:\学习笔记\obsidian知识库\deepseek_harness_study`，不在其他位置另建一套进度。
+- 本库固定位置为 `C:\Personal_Projects\knowledge-base\deepseek_harness_study`，不在其他位置另建一套进度。
 
 ## 笔记与事实
 
@@ -1808,7 +1808,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 ### 最早现存根 README 备份全文（历史记录）
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak`（全文）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak`（全文）
 
 ````markdown
 ---
@@ -1825,7 +1825,7 @@ tags:
 
 **当前：第01章学习中，第1、2节已学习；下一步是第3节「仓库根目录的不同文件和文件夹为何分类」。**
 
-学习目录固定为：`C:\学习笔记\obsidian知识库\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
+学习目录固定为：`C:\Personal_Projects\knowledge-base\deepseek_harness_study`。整理日期为 2026-11-08，不代表原课程的授课日期。
 
 ## 从哪里开始
 
@@ -1890,7 +1890,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 ### 最早导航备份对完整分节尚未确定的记录
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\00-学习导航与进度.md.bak`（第 95—101 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\00-学习导航与进度.md.bak`（第 95—101 行）
 
 ````markdown
 
@@ -1903,7 +1903,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 ### 搭建九章框架的历史记录
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\学习变更记录.md`（第 13—25 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\学习变更记录.md`（第 13—25 行）
 
 ````markdown
 ## 2026-11-08｜搭建九章学习框架
@@ -1923,7 +1923,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 ### 第二章原有完整学习主线
 
-来源文件：`C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1974—1976 行）
+来源文件：`C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md`（第 1974—1976 行）
 
 ````markdown
 **第二章的完整学习主线**：为什么需要规则 → 规则如何被发现 → 多层规则怎样适用 → 不同 Agent 如何读取 → 怎样编写清晰规则 → 如何检查规则是否真正发挥作用。
@@ -1937,33 +1937,33 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 | 来源文件 | 本资料使用方式 |
 |---|---|
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\00-学习导航与进度.md.bak` | 第95—101行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak` | 第49—59行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\00-学习导航与进度.md` | 第11—27行；第39—39行；第65—65行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\README.md` | 第15—20行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\01-仓库全貌\笔记.md` | 第30—34行；第190—196行；第836—846行；第1261—1269行；第15—22行；第36—42行；第852—852行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\README.md` | 第15—20行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\02-AI规则体系\笔记.md` | 第15—21行；第354—354行；第652—652行；第964—964行；第1262—1264行；第1590—1601行；第1633—1633行；第1974—1976行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\README.md` | 第15—20行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\03-文档规范\笔记.md` | 第19—19行；第15—19行；第597—597行；第988—997行；第1613—1624行；第2307—2309行；第2784—2788行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\README.md` | 第15—20行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\04-工程配置\笔记.md` | 第15—18行；第20—31行；第638—640行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\README.md` | 第21—28行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\05-质量保障\笔记.md` | 第24—33行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\README.md` | 第21—28行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\06-GitHub-CI-CD\笔记.md` | 第24—34行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\README.md` | 第21—28行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\07-Git协作规范\笔记.md` | 第24—34行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\README.md` | 第21—28行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\08-AI自主管理机制\笔记.md` | 第24—34行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\README.md` | 第21—28行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\09-综合实战\笔记.md` | 第24—33行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\AGENTS.md` | 第5—8行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\README.md` | 第9—11行；第54—60行；全文 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\README.md.bak` | 第14—18行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\笔记.md.bak` | 第20—34行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第02节归档前-184835\00-学习导航与进度.md.bak` | 第11—13行 |
-| `C:\学习笔记\obsidian知识库\deepseek_harness_study\学习变更记录.md` | 第13—25行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\00-学习导航与进度.md.bak` | 第95—101行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\.归档备份\2026-11-08-第01章第03至05节归档前-193424\README.md.bak` | 第49—59行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\00-学习导航与进度.md` | 第11—27行；第39—39行；第65—65行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\README.md` | 第15—20行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\01-仓库全貌\笔记.md` | 第30—34行；第190—196行；第836—846行；第1261—1269行；第15—22行；第36—42行；第852—852行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\README.md` | 第15—20行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\02-AI规则体系\笔记.md` | 第15—21行；第354—354行；第652—652行；第964—964行；第1262—1264行；第1590—1601行；第1633—1633行；第1974—1976行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\README.md` | 第15—20行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\03-文档规范\笔记.md` | 第19—19行；第15—19行；第597—597行；第988—997行；第1613—1624行；第2307—2309行；第2784—2788行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\README.md` | 第15—20行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\04-工程配置\笔记.md` | 第15—18行；第20—31行；第638—640行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\README.md` | 第21—28行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\05-质量保障\笔记.md` | 第24—33行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\README.md` | 第21—28行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\06-GitHub-CI-CD\笔记.md` | 第24—34行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\README.md` | 第21—28行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\07-Git协作规范\笔记.md` | 第24—34行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\README.md` | 第21—28行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\08-AI自主管理机制\笔记.md` | 第24—34行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\README.md` | 第21—28行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\09-综合实战\笔记.md` | 第24—33行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\AGENTS.md` | 第5—8行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\README.md` | 第9—11行；第54—60行；全文 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\README.md.bak` | 第14—18行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第01节归档前-032151\04-工程配置\笔记.md.bak` | 第20—34行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\deepseek harness\备份\2026-11-15-第四章第02节归档前-184835\00-学习导航与进度.md.bak` | 第11—13行 |
+| `C:\Personal_Projects\knowledge-base\deepseek_harness_study\学习变更记录.md` | 第13—25行 |
 
 ## 附录五、检查文件清单与保护验证
 
@@ -1971,7 +1971,7 @@ Mermaid 是在笔记中用文字描述、由 Obsidian 显示成图的方式；�
 
 以下为已全文载入、检索的92份现存文字资料。路径均以本节给出的知识库根目录为起点，`根目录 + 相对路径` 即实际来源路径；所有直接支持结论的引文另已标出完整绝对路径。
 
-根目录：`C:\学习笔记\obsidian知识库\deepseek_harness_study`
+根目录：`C:\Personal_Projects\knowledge-base\deepseek_harness_study`
 
 | 序号 | 相对路径 | 类型 | 原文件字节数 |
 |---|---|---|---|
