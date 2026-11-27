@@ -8,7 +8,9 @@ updated: 2026-11-27
 
 ## 一句话结论
 
-**CI/CD** 是给软件项目搭一套**“自动质检（CI）+ 自动发货上线（CD）”的云端流水线**；**GitHub Actions** 就是 GitHub 内置的自动化引擎——你在仓库里放一份 `.yml` 剧本，推代码后它自动租一台临时云端电脑替你敲命令检查、测试、打包，通过后再自动（或等你点按钮）部署到线上。
+**CI/CD** 是给软件项目搭一套**“自动质检（CI）+ 自动发货上线（CD）”的云端流水线**；**GitHub Actions** 就是 GitHub 内置的自动化引擎——你在仓库里放一份 `.yml` 配置文件/脚本，推代码后它自动租一台临时云端电脑替你敲命令检查、测试、打包，通过后再自动（或等你点按钮）部署到线上。
+
+![CI/CD 完整闭环全景图（串联全部前置知识）](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/00-CICD全景闭环-串联前置知识-教学示意.svg)
 
 ## 问题背景
 
@@ -67,7 +69,7 @@ updated: 2026-11-27
 
 ### 二、GitHub Actions 是什么？用真实 31 行代码拆透 6 个零件
 
-**GitHub Actions** 就是 **GitHub 内置的自动化干活引擎**（专门用来实现 CI/CD、定时任务等）。它的运行原理很简单：**在仓库固定目录 `.github/workflows/` 下放一份 `.yml` 剧本文件，命中触发条件时，GitHub 临时开一台云端 Ubuntu 电脑，按剧本顺序替你敲 CLI 命令，跑完立刻销毁这台电脑**（见 [[CLI 是什么]]）。
+**GitHub Actions** 就是 **GitHub 内置的自动化干活引擎**（专门用来实现 CI/CD、定时任务等）。它的运行原理很简单：**在仓库固定目录 `.github/workflows/` 下放一份 `.yml` 脚本文件，命中触发条件时，GitHub 临时开一台云端 Ubuntu 电脑，按脚本顺序替你敲 CLI 命令，跑完立刻销毁这台电脑**（见 [[CLI 是什么]]）。
 
 ```text
 【教学示意：GitHub Actions 完整执行流程】
@@ -88,24 +90,24 @@ updated: 2026-11-27
 
 #### 直接拿真实文件学：`haoek/personal-portal/.github/workflows/portal-ci.yml`（全长仅 31 行）
 
-下面这份就是 `haoek/personal-portal` 仓库里真实存在的 CI 剧本，正好把 6 个零件里的前 5 个一次看透：
+下面这份就是 `haoek/personal-portal` 仓库里真实存在的 CI 脚本，正好把 6 个零件里的前 5 个一次看透：
 
 ```yaml
 # 【零件 1：Workflow 工作流】整份文件就是一个 Workflow，name 是它在网页上显示的名字
 name: Portal CI
 
-# 【零件 2：Trigger / Event 触发器】规定“什么时候自动启动这份剧本”
+# 【零件 2：Trigger / Event 触发器】规定“什么时候自动启动这份脚本”
 on:
   pull_request:
     branches: [main]       # 有人向 main 分支提合并请求（PR）时触发
   push:
     branches: [main]       # 有人把代码 push 到 main 分支时触发
 
-# 权限声明：本剧本只需要“只读”仓库代码，不需要写权限（最小权限更安全）
+# 权限声明：本脚本只需要“只读”仓库代码，不需要写权限（最小权限更安全）
 permissions:
   contents: read
 
-# 【零件 3：Job 任务 / 大工段】一份剧本里可以有多个 Job；这里只有 1 个，名字叫 check
+# 【零件 3：Job 任务 / 大工段】一份脚本里可以有多个 Job；这里只有 1 个，名字叫 check
 jobs:
   check:
     # 【零件 4：Runner 执行器】向 GitHub 临时租一台什么系统的电脑：最新版 Ubuntu Linux
@@ -150,9 +152,9 @@ jobs:
 
 | 零件 | 大白话定义 | 在 `.yml` 里怎么认 |
 |---|---|---|
-| **Workflow（工作流）** | 一整份自动化任务剧本（不仅能写检查，也能写部署、定时任务） | `.github/workflows/` 下的每个 `.yml` 文件 |
-| **Trigger（触发器）** | 什么时候启动这份剧本 | `on:` 下面（如 `push`、`pull_request`、`workflow_dispatch`、`schedule`） |
-| **Job（大任务）** | 剧本里的大工段，每个 Job 分一台临时电脑；**默认并行跑** | `jobs:` 下面（如 `check:`、`deploy:`） |
+| **Workflow（工作流）** | 一整份自动化任务脚本（不仅能写检查，也能写部署、定时任务） | `.github/workflows/` 下的每个 `.yml` 文件 |
+| **Trigger（触发器）** | 什么时候启动这份脚本 | `on:` 下面（如 `push`、`pull_request`、`workflow_dispatch`、`schedule`） |
+| **Job（大任务）** | 脚本里的大工段，每个 Job 分一台临时电脑；**默认并行跑** | `jobs:` 下面（如 `check:`、`deploy:`） |
 | **Runner（执行器）** | 临时租来的云端虚拟机操作系统 | `runs-on: ubuntu-latest` |
 | **Step（小步骤）** | 一台临时电脑里从上到下依次执行的动作（`uses:` 用现成积木，`run:` 敲命令） | `steps:` 下面的每一条 `-` |
 | **Secrets（保险箱）** | 存放 SSH 私钥、密码、API Key 的安全仓库 | `${{ secrets.变量名 }}` |
@@ -176,33 +178,43 @@ jobs:
 
 ---
 
-### 四、真实 GitHub Actions 界面导览（直接用 `haoek` 账号的 6 张实景截图）
+### 四、真实 GitHub Actions 界面逐块认路（基于 `haoek` 账号 6 张实景截图）
 
 #### 1. `personal-portal` 的 Actions 总控台列表页
 
 ![personal-portal Actions 列表页](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/01-portal-actions-列表页.png)
 
-- 顶部 `haoek / personal-portal` 带小锁图标（私有仓库），当前高亮 **`Actions`** 标签。
-- 左侧 `Workflows` 下方显示你的剧本名字 **`Portal CI`**（对应 `.github/workflows/portal-ci.yml` 里的 `name: Portal CI`）。
-- 中间 2 条全是绿勾，正好演示了两种不同触发器：`#1` 是由 **`Pull request #1`** 触发（9s），`#2` 是由 **`push` 到 `main`** 触发（10s）。
+逐块认清页面上每个按钮和区域的作用：
+- **顶部导航栏**：`haoek / personal-portal` 带小锁图标表示私有仓库；当前高亮 **`Actions`** 标签就是自动化流水线总控台（右侧 `More` 或 `Settings` 用来进设置页配密钥）。
+- **左侧 `Workflows` 列表**：列出 `.github/workflows/` 目录下的每一个 `.yml` 配置文件，这里显示的 **`Portal CI`** 就是 `portal-ci.yml` 第一行的 `name: Portal CI`。点击某个具体工作流后，若配置了 `workflow_dispatch`，右侧会出现手动运行的 **`Run workflow`** 按钮。
+- **右上角 `New workflow` 按钮**：在网页上直接用官方模板新建一个 `.yml` 配置文件（实际开发通常在本地编辑器写好后随代码 `git push`）。
+- **中间筛选栏与运行历史**：可按 `Workflow`（哪个脚本）、`Event`（哪种触发方式）筛选；每条记录左侧的图标表示状态（绿勾 = 成功，红叉 = 失败，黄圈 = 运行中，黄三角 = 待审批）。图中 `#1` 由 **`Pull request #1`** 触发（9s），`#2` 由合并后 **`push` 到 `main`** 触发（10s）。
 
 #### 2. `personal-portal` 单次运行详情页与任务图
 
 ![personal-portal 运行详情与任务图](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/02-portal-run-详情与任务图.png)
 
-- 顶部卡片：谁触发的（`haoek pushed e9a51ed main`）、状态 `Success`、总耗时 `10s`，注意左下角 **`Artifacts: —`**——这就是构建产物暂存区，因为本次脚本没上传产物所以显示横杠。
-- 下方可视化任务图：`portal-ci.yml`（`on: push`）下只有 1 个 Job：`check`（耗时 `7s`）。如果后面加上 `deploy` 并写 `needs: check`，图里就会出现一条从 `check` 指向 `deploy` 的箭头连线。
+逐块认清详情页里的核心按钮：
+- **右上角 `Re-run all jobs` 按钮**：如果某次失败只是因为临时网络波动（如拉依赖超时），不用改代码重新 push，直接点它就能让 GitHub 重新租台电脑重跑一遍！
+- **顶部摘要卡片**：显示谁在何时通过什么事件触发（`haoek pushed e9a51ed main`）、最终状态 `Success`、总耗时 `10s`，以及 **`Artifacts: —`**（构建产物暂存区：若脚本上传了打包成品，这里会出现下载链接；没上传就显示横杠）。
+- **左侧 `Run details`**：
+  - **`Usage`**：点开可看这次运行扣了你多少分钟的免费额度（私有仓库每月 2,000 分钟 Linux 额度）；
+  - **`Workflow file`**：点开直接查看触发这次运行那一刻的 `.yml` 脚本源码快照。
+- **中间可视化任务图**：显示 `portal-ci.yml`（`on: push`）下有 1 个 Job：`check`（`7s`）。未来加上 `deploy` 且写 `needs: check` 后，图里会出现一条从 `check` 指向 `deploy` 的箭头连线。
 
 #### 3. `personal-portal` 单个 Job 的步骤列表与真实终端日志
 
 ![personal-portal check Job 步骤与日志](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/03-portal-job-步骤与真实日志.png)
 
-- 每一行严格对应 `portal-ci.yml` 里的每一个 `Step`：
+排错必看的界面：
+- **顶部 `Search logs` 搜索框**：日志有几千行时，直接搜 `error` 或 `failed` 瞬间定位报错行；右侧齿轮图标可选择显示每行的时间戳或下载完整纯文本日志。
+- **每一行折叠面板 = 一个 `Step`**：
   - `Set up job`（1s）：GitHub 启动并准备临时 Ubuntu 电脑；
   - `Run actions/checkout@...`（1s）：拉取仓库代码；
   - `Run actions/setup-node@...`（1s）：装好 Node.js 24；
-  - `Check JavaScript syntax`（0s）：展开的真实黑框框日志直接显示 `node --check entries.js`、`node --check main.js`，以及执行的 Shell 是 `/usr/bin/bash`；
-  - `Check that the page and assets can load`（1s）：在临时电脑里起 Python 本地服务并用 `curl` 逐个验证网页和图片能正常打开。
+  - `Check JavaScript syntax`（0s）：点开即可看到真实执行的命令 `node --check entries.js`、`node --check main.js`（以及所用 Shell `/usr/bin/bash`）；
+  - `Check that the page and assets can load`（1s）：运行冒烟测试，临时起 Python 本地服务并用 `curl` 逐个验证网页和图片能正常打开。
+- **排错操作**：一旦某次运行变红叉，直接点进带红叉的 Job → 展开带红叉的 Step → 复制最后十几行红色报错给 AI，就能快速定位修复。
 
 #### 4. 仓库设置里的 Secrets 保险箱、Pages 与 Environments 入口
 
@@ -319,7 +331,11 @@ jobs:
 ## 延伸
 
 - 理解云端 Runner 里每一步 `run:` 背后执行的命令行工具：[[CLI 是什么]]
+- 理解代码如何编译、打包、构建成产物：[[源码、编译、打包、构建与构建产物是什么]]
+- 理解 Docker 镜像、容器、数据卷与 Docker Compose：[[Docker 是什么，镜像、容器与 Docker Compose 入门]]
+- 理解反向代理（Nginx / Caddy）与 HTTPS 证书：[[Web 服务器、反向代理（Nginx 与 Caddy）与 HTTPS 证书是什么]]
+- 理解环境变量的 4 种来源与 `.env`：[[环境变量与 .env 文件是什么]]
+- 理解 CI 与上线后的快速验活检查：[[冒烟测试（Smoke Test）是什么]]
 - 理解 CD 部署时通过加密通道遥控云服务器：[[SSH 是什么，能干什么]]
 - 理解 API、SDK、MCP、Skill 的分工与配合：[[Skill、MCP、API 与 SDK 的区别与形态]]
-- 理解服务器镜像基础：[[云服务器的镜像是什么，怎么选]]
 - 后续系统课程中也有专门章节学习大型仓库的 CI/CD 工程规范：`deepseek_harness_study/06-GitHub-CI-CD/`（尚未开始）
