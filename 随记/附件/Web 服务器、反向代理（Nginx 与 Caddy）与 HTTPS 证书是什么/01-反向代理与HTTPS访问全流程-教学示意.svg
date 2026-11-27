@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+  <defs>
+    <marker id="rarr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="rsh" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="580" rx="14" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#0f172a">访客输入 https://域名 到打开网站：反向代理与 HTTPS 全流程</text>
+  <rect x="836" y="16" width="96" height="28" rx="14" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="884" y="35" font-size="13" font-weight="600" fill="#0369a1" text-anchor="middle">教学示意</text>
+
+  <!-- 左侧：访客浏览器 -->
+  <rect x="28" y="84" width="194" height="232" rx="12" fill="#ffffff" stroke="#3b82f6" stroke-width="1.6" filter="url(#rsh)"/>
+  <rect x="40" y="96" width="170" height="28" rx="6" fill="#eff6ff"/>
+  <text x="125" y="115" font-size="13.5" font-weight="700" fill="#1d4ed8" text-anchor="middle">① 访客浏览器</text>
+  <text x="42" y="148" font-size="12" fill="#0f172a">输入不带端口的网址：</text>
+  <rect x="42" y="158" width="166" height="44" rx="6" fill="#f1f5f9"/>
+  <text x="50" y="176" font-size="11.5" font-weight="600" fill="#0369a1">https://xiaohaoxek.com</text>
+  <text x="50" y="194" font-size="11.5" font-weight="600" fill="#047857">https://ai-test.xxx.com</text>
+  <text x="42" y="226" font-size="11.5" fill="#475569">• 查 DNS 得到服务器 IP</text>
+  <text x="42" y="246" font-size="11.5" fill="#475569">• https 默认连 443 端口</text>
+  <text x="42" y="266" font-size="11.5" fill="#475569">• http 默认连 80 端口</text>
+  <text x="42" y="294" font-size="11.5" font-weight="600" fill="#16a34a">验证证书通过 → 亮小锁🔒</text>
+
+  <!-- 网络加密箭头 -->
+  <line x1="222" y1="200" x2="294" y2="200" stroke="#16a34a" stroke-width="2.2" marker-end="url(#rarr)"/>
+  <rect x="226" y="168" width="64" height="24" rx="5" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="258" y="184" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle">HTTPS 加密</text>
+  <text x="258" y="218" font-size="11" fill="#475569" text-anchor="middle">80 / 443</text>
+
+  <!-- 右侧大框：同一台腾讯云服务器 -->
+  <rect x="300" y="64" width="632" height="278" rx="14" fill="#ffffff" stroke="#94a3b8" stroke-width="1.8" stroke-dasharray="6 4" filter="url(#rsh)"/>
+  <text x="318" y="88" font-size="13.5" font-weight="700" fill="#334155">② 你的同一台云服务器（安全组只需开放 80 / 443，内部 3000 端口不对外暴露）</text>
+
+  <!-- 总门卫：Caddy / Nginx -->
+  <rect x="318" y="106" width="246" height="218" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.8"/>
+  <rect x="330" y="118" width="222" height="30" rx="6" fill="#fde68a"/>
+  <text x="441" y="138" font-size="13.5" font-weight="700" fill="#92400e" text-anchor="middle">总门卫：Caddy 或 Nginx</text>
+  <text x="332" y="172" font-size="12" font-weight="700" fill="#78350f">全机唯一霸占 80 &amp; 443 端口：</text>
+  <text x="332" y="196" font-size="12" fill="#0f172a">1. 自动把 HTTP(80) 跳 HTTPS(443)</text>
+  <text x="332" y="218" font-size="12" fill="#0f172a">2. 管 HTTPS 证书（加解密流量）</text>
+  <text x="332" y="240" font-size="12" fill="#0f172a">3. 按“域名”把请求精准分流：</text>
+  <text x="332" y="262" font-size="12" fill="#0f172a">4. 顺手压缩网页 (gzip/zstd) 提速</text>
+  <text x="332" y="290" font-size="11.5" fill="#b45309">• 静态网站 → 直接发硬盘文件</text>
+  <text x="332" y="308" font-size="11.5" fill="#b45309">• 动态网站 → 反向代理转内部端口</text>
+
+  <!-- 分流箭头 1：去门户静态目录 -->
+  <line x1="564" y1="162" x2="636" y2="162" stroke="#0284c7" stroke-width="2" marker-end="url(#rarr)"/>
+  <text x="600" y="152" font-size="11" font-weight="600" fill="#0369a1" text-anchor="middle">门户域名</text>
+
+  <!-- 网站 A：静态文件目录 -->
+  <rect x="642" y="112" width="272" height="94" rx="10" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="656" y="136" font-size="13.5" font-weight="700" fill="#0369a1">网站 A：personal-portal (纯静态)</text>
+  <text x="656" y="158" font-size="12" fill="#0f172a">方式：Web 服务器直接读静态目录</text>
+  <text x="656" y="178" font-size="11.5" fill="#475569">路径：/var/www/portal/index.html</text>
+  <text x="656" y="196" font-size="11.5" fill="#0284c7">不需要开 Node/Python，极省内存！</text>
+
+  <!-- 分流箭头 2：去日报 3000 端口 -->
+  <line x1="564" y1="268" x2="636" y2="268" stroke="#059669" stroke-width="2" marker-end="url(#rarr)"/>
+  <text x="600" y="258" font-size="11" font-weight="600" fill="#047857" text-anchor="middle">日报域名</text>
+
+  <!-- 网站 B：反向代理给 3000 端口 -->
+  <rect x="642" y="220" width="272" height="104" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="656" y="244" font-size="13.5" font-weight="700" fill="#047857">网站 B：xiaohao-daily (全栈动态)</text>
+  <text x="656" y="266" font-size="12" fill="#0f172a">方式：反向代理转发 (reverse_proxy)</text>
+  <text x="656" y="286" font-size="11.5" fill="#475569">转发到内部：web:3000 (或 127.0.0.1:3000)</text>
+  <text x="656" y="306" font-size="11.5" fill="#059669">内部再连 api:3001 和 db:5432</text>
+
+  <!-- 底部双栏对比：左=正向代理 vs 反向代理；右=Caddy vs Nginx -->
+  <rect x="28" y="362" width="442" height="196" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#rsh)"/>
+  <rect x="42" y="374" width="414" height="28" rx="6" fill="#f5f3ff"/>
+  <text x="249" y="393" font-size="13.5" font-weight="700" fill="#6d28d9" text-anchor="middle">必分清：正向代理 (Clash) vs 反向代理 (Caddy/Nginx)</text>
+
+  <rect x="44" y="414" width="410" height="58" rx="8" fill="#faf5ff" stroke="#d8b4fe"/>
+  <text x="56" y="435" font-size="12.5" font-weight="700" fill="#5b21b6">正向代理（站在客户端这边）</text>
+  <text x="56" y="456" font-size="12" fill="#334155">替“你”出门访问外部网站，隐藏你的真实身份（如 Clash）</text>
+
+  <rect x="44" y="484" width="410" height="58" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="56" y="505" font-size="12.5" font-weight="700" fill="#92400e">反向代理（站在服务器大门口）</text>
+  <text x="56" y="526" font-size="12" fill="#334155">替“服务器”统一迎客、管证书、按域名分流，隐藏内部端口</text>
+
+  <!-- 右栏：Caddy vs Nginx -->
+  <rect x="490" y="362" width="442" height="196" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#rsh)"/>
+  <rect x="504" y="374" width="414" height="28" rx="6" fill="#ecfdf5"/>
+  <text x="711" y="393" font-size="13.5" font-weight="700" fill="#047857" text-anchor="middle">选型对比：Caddy vs Nginx（一台机只选一个守 80/443）</text>
+
+  <rect x="506" y="414" width="410" height="58" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="518" y="435" font-size="12.5" font-weight="700" fill="#065f46">Caddy（个人推荐 · xiaohao-daily 默认自带）</text>
+  <text x="518" y="456" font-size="12" fill="#334155">配置极简（几行搞定），全自动申请和续期免费 HTTPS 证书</text>
+
+  <rect x="506" y="484" width="410" height="58" rx="8" fill="#f1f5f9" stroke="#94a3b8"/>
+  <text x="518" y="505" font-size="12.5" font-weight="700" fill="#1e293b">Nginx（老牌王者 · 大厂与宝塔面板标配）</text>
+  <text x="518" y="526" font-size="12" fill="#334155">性能极强、生态最全；HTTPS 需另配 Certbot 或手动放证书</text>
+</svg>
