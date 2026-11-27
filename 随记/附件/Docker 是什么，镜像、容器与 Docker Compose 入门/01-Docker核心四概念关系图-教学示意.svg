@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+  <defs>
+    <marker id="darr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="dsh" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="560" rx="14" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#0f172a">Docker 核心原理：从配方文件到运行中的隔离容器</text>
+  <rect x="836" y="16" width="96" height="28" rx="14" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="884" y="35" font-size="13" font-weight="600" fill="#0369a1" text-anchor="middle">教学示意</text>
+
+  <!-- 上半部主链：Dockerfile -> Image -> Containers -->
+  <!-- 1. Dockerfile -->
+  <rect x="28" y="64" width="236" height="196" rx="12" fill="#ffffff" stroke="#a5b4fc" stroke-width="1.6" filter="url(#dsh)"/>
+  <rect x="42" y="78" width="208" height="30" rx="6" fill="#eef2ff"/>
+  <text x="146" y="98" font-size="14" font-weight="700" fill="#3730a3" text-anchor="middle">① Dockerfile (制造配方)</text>
+  <text x="44" y="130" font-size="12.5" fill="#0f172a">纯文本清单，写明怎么造箱子：</text>
+  <text x="44" y="154" font-size="12" fill="#4338ca">• FROM：选底子 (如 Node 24)</text>
+  <text x="44" y="176" font-size="12" fill="#4338ca">• COPY：拷进源码与配置</text>
+  <text x="44" y="198" font-size="12" fill="#4338ca">• RUN：装依赖、跑 build</text>
+  <text x="44" y="220" font-size="12" fill="#4338ca">• CMD：开机后默认跑啥命令</text>
+  <text x="44" y="246" font-size="11.5" fill="#64748b">存在你的 Git 代码仓库里</text>
+
+  <!-- 箭头 1->2 -->
+  <line x1="264" y1="162" x2="342" y2="162" stroke="#475569" stroke-width="2" marker-end="url(#darr)"/>
+  <rect x="270" y="136" width="66" height="22" rx="4" fill="#e2e8f0"/>
+  <text x="303" y="151" font-size="11" font-weight="700" fill="#1e293b" text-anchor="middle">docker build</text>
+
+  <!-- 2. Image 镜像 -->
+  <rect x="348" y="64" width="248" height="196" rx="12" fill="#ffffff" stroke="#38bdf8" stroke-width="1.8" filter="url(#dsh)"/>
+  <rect x="362" y="78" width="220" height="30" rx="6" fill="#e0f2fe"/>
+  <text x="472" y="98" font-size="14" font-weight="700" fill="#0369a1" text-anchor="middle">② 镜像 Image (只读成品模板)</text>
+  <text x="364" y="130" font-size="12.5" fill="#0f172a">打包好的标准化“集装箱模板”：</text>
+  <rect x="364" y="142" width="216" height="82" rx="8" fill="#f0f9ff" stroke="#7dd3fc"/>
+  <text x="472" y="162" font-size="12" font-weight="600" fill="#0c4a6e" text-anchor="middle">精简 Linux 环境 + Node 24</text>
+  <text x="472" y="182" font-size="12" font-weight="600" fill="#0c4a6e" text-anchor="middle">+ 装好的依赖 + 构建成品代码</text>
+  <text x="472" y="206" font-size="11.5" fill="#0369a1" text-anchor="middle">只读不可修改 · 还没通电运行</text>
+  <text x="364" y="246" font-size="11.5" fill="#64748b">例：aihot-app、postgres:17-alpine</text>
+
+  <!-- 箭头 2->3 -->
+  <line x1="596" y1="162" x2="674" y2="162" stroke="#475569" stroke-width="2" marker-end="url(#darr)"/>
+  <rect x="602" y="136" width="66" height="22" rx="4" fill="#d1fae5"/>
+  <text x="635" y="151" font-size="11" font-weight="700" fill="#065f46" text-anchor="middle">docker run</text>
+
+  <!-- 3. Container 容器 -->
+  <rect x="680" y="64" width="252" height="196" rx="12" fill="#ffffff" stroke="#10b981" stroke-width="1.8" filter="url(#dsh)"/>
+  <rect x="694" y="78" width="224" height="30" rx="6" fill="#ecfdf5"/>
+  <text x="806" y="98" font-size="14" font-weight="700" fill="#047857" text-anchor="middle">③ 容器 Container (运行中实例)</text>
+  <text x="696" y="128" font-size="12" fill="#0f172a">把 1 个镜像通电，可开出多个容器：</text>
+
+  <rect x="696" y="138" width="220" height="32" rx="6" fill="#d1fae5" stroke="#34d399"/>
+  <text x="806" y="159" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle">容器 A：运行 web 网页 (独立隔离)</text>
+
+  <rect x="696" y="176" width="220" height="32" rx="6" fill="#d1fae5" stroke="#34d399"/>
+  <text x="806" y="197" font-size="12" font-weight="600" fill="#065f46" text-anchor="middle">容器 B：运行 api 后端 (独立隔离)</text>
+
+  <text x="696" y="232" font-size="11.5" fill="#475569">秒级启动 · 互不打架 · 删掉不留垃圾</text>
+  <text x="696" y="248" font-size="11.5" fill="#dc2626">注意：容器删掉，内部临时文件会清空！</text>
+
+  <!-- 下半部：三个关键配套机制 -->
+  <text x="28" y="294" font-size="15" font-weight="700" fill="#0f172a">用好 Docker 必须知道的 3 个配套机制</text>
+
+  <!-- 机制 1：镜像仓库 Registry -->
+  <rect x="28" y="308" width="290" height="172" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#dsh)"/>
+  <rect x="42" y="320" width="262" height="28" rx="6" fill="#fef3c7"/>
+  <text x="173" y="339" font-size="13.5" font-weight="700" fill="#92400e" text-anchor="middle">④ 镜像仓库 Registry (镜像商店)</text>
+  <text x="44" y="370" font-size="12.5" fill="#0f172a">存放和分发镜像的云端仓库：</text>
+  <text x="44" y="394" font-size="12" fill="#475569">• 常见：Docker Hub、GitHub GHCR、</text>
+  <text x="44" y="412" font-size="12" fill="#475569">  阿里云镜像仓库</text>
+  <text x="44" y="436" font-size="12" fill="#b45309">• docker pull：直接拉官方现成数据库</text>
+  <text x="44" y="456" font-size="12" fill="#b45309">• docker push：CI 打好镜像推上去</text>
+
+  <!-- 机制 2：端口映射 Ports -->
+  <rect x="335" y="308" width="290" height="172" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4" filter="url(#dsh)"/>
+  <rect x="349" y="320" width="262" height="28" rx="6" fill="#f0f9ff"/>
+  <text x="480" y="339" font-size="13.5" font-weight="700" fill="#0369a1" text-anchor="middle">⑤ 端口映射 Ports (在墙上开门)</text>
+  <text x="351" y="370" font-size="12.5" fill="#0f172a">容器默认封闭隔离，外面进不去：</text>
+  <rect x="351" y="384" width="258" height="44" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+  <text x="480" y="403" font-size="12.5" font-weight="700" fill="#0f172a" text-anchor="middle">ports: - "8080:3000"</text>
+  <text x="480" y="421" font-size="11.5" fill="#475569" text-anchor="middle">宿主机外面 8080 ──► 容器里面 3000</text>
+  <text x="351" y="452" font-size="12" fill="#475569">不写 ports 的容器（如 db）只供内网用，</text>
+  <text x="351" y="468" font-size="12" fill="#0369a1">外部黑客根本扫不到，更安全！</text>
+
+  <!-- 机制 3：数据卷 Volume -->
+  <rect x="642" y="308" width="290" height="172" rx="12" fill="#ffffff" stroke="#fb923c" stroke-width="1.6" filter="url(#dsh)"/>
+  <rect x="656" y="320" width="262" height="28" rx="6" fill="#fff7ed"/>
+  <text x="787" y="339" font-size="13.5" font-weight="700" fill="#c2410c" text-anchor="middle">⑥ 数据卷 Volume (防丢数据保险柜)</text>
+  <text x="658" y="370" font-size="12.5" fill="#0f172a">容器升级时会删旧建新，数据放哪？</text>
+  <rect x="658" y="384" width="258" height="44" rx="8" fill="#fff7ed" stroke="#fdba74"/>
+  <text x="787" y="403" font-size="12" font-weight="700" fill="#9a3412" text-anchor="middle">容器 /var/lib/postgresql/data</text>
+  <text x="787" y="421" font-size="11.5" fill="#7c2d12" text-anchor="middle">挂载到 ──► 云服务器真实硬盘目录</text>
+  <text x="658" y="452" font-size="12" fill="#0f172a">结果：容器随便删、随便升级重装，</text>
+  <text x="658" y="468" font-size="12" font-weight="700" fill="#c2410c">数据库和用户文件稳稳留着绝不丢！</text>
+
+  <!-- 底部对比条：容器 vs 传统虚拟机 -->
+  <rect x="28" y="496" width="904" height="44" rx="10" fill="#0f172a"/>
+  <text x="480" y="523" font-size="13" font-weight="600" fill="#ffffff" text-anchor="middle">容器 vs 虚拟机：虚拟机要虚拟一整套操作系统（笨重、开机几十秒）；Docker 容器共用宿主机 Linux 内核，1 秒启动、极其省内存！</text>
+</svg>
