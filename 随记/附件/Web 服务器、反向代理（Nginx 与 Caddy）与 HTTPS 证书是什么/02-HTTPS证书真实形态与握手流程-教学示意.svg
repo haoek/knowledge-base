@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+  <defs>
+    <marker id="harr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="hsh" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="560" rx="14" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#0f172a">HTTPS 证书真实形态 &amp; 反向代理使用全过程</text>
+  <rect x="836" y="16" width="96" height="28" rx="14" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="884" y="35" font-size="13" font-weight="600" fill="#0369a1" text-anchor="middle">教学示意</text>
+
+  <!-- 上半部：证书的真实形态（硬盘里 2 个纯文本文件） -->
+  <rect x="28" y="58" width="904" height="162" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#hsh)"/>
+  <text x="46" y="84" font-size="14" font-weight="700" fill="#0f172a">一、真实形态：根本不抽象，就是你云服务器硬盘里的 2 个纯文本文件</text>
+
+  <!-- 文件 1：证书 .pem -->
+  <rect x="46" y="96" width="474" height="110" rx="8" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="60" y="118" font-size="13" font-weight="700" fill="#0369a1">文件 1：证书文件（fullchain.pem / .crt）── 可公开给访客看</text>
+  <text x="60" y="139" font-size="11.5" fill="#334155">内容是一段 -----BEGIN CERTIFICATE----- 开头的字母数字，翻译出来包含 5 项：</text>
+  <text x="60" y="160" font-size="12" fill="#0f172a">① 绑定的域名 (ai-test.xiaohaoxek.com)　② 发证机构 CA (Let's Encrypt)</text>
+  <text x="60" y="180" font-size="12" fill="#0f172a">③ 有效期 (如 90 天)　④ 网站【公钥】　⑤ CA 盖的防伪数字签名（改一字即失效）</text>
+  <text x="60" y="198" font-size="11" fill="#0284c7">相当于：带有公安防伪钢印、印着网站名字和公钥的“公开身份证”</text>
+
+  <!-- 文件 2：私钥 .key -->
+  <rect x="538" y="96" width="376" height="110" rx="8" fill="#fef2f2" stroke="#f87171" stroke-width="1.5"/>
+  <text x="552" y="118" font-size="13" font-weight="700" fill="#b91c1c">文件 2：私钥文件（privkey.key）── 绝密！永不外发</text>
+  <text x="552" y="139" font-size="11.5" fill="#334155">内容是一段 -----BEGIN PRIVATE KEY----- 开头的字符</text>
+  <text x="552" y="160" font-size="12" fill="#0f172a">• 只死死留在你的云服务器硬盘上，绝不传给浏览器</text>
+  <text x="552" y="180" font-size="12" fill="#0f172a">• 只有拿着这把真私钥，才能通过数学验证自证身份</text>
+  <text x="552" y="198" font-size="11" fill="#dc2626">黑客就算抄走公开的 .pem 证书，没有 .key 也冒充不了你！</text>
+
+  <!-- 下半部：反向代理怎么用这 2 个文件（4 步交互） -->
+  <rect x="28" y="236" width="904" height="304" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#hsh)"/>
+  <text x="46" y="262" font-size="14" font-weight="700" fill="#0f172a">二、反向代理（Nginx / Caddy）是怎么用这两个文件的？（4 步全过程）</text>
+
+  <!-- 三个参与者柱子 -->
+  <!-- 左：访客浏览器 -->
+  <rect x="46" y="278" width="196" height="244" rx="10" fill="#eff6ff" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="144" y="302" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">访客浏览器</text>
+  <text x="144" y="322" font-size="11.5" fill="#475569" text-anchor="middle">(出厂内置全球 CA 信任名单)</text>
+
+  <rect x="58" y="346" width="172" height="58" rx="6" fill="#ffffff" stroke="#93c5fd"/>
+  <text x="144" y="366" font-size="12" font-weight="700" fill="#1e40af" text-anchor="middle">核验 .pem 证书：</text>
+  <text x="144" y="384" font-size="11.5" fill="#334155" text-anchor="middle">查域名 / 查过期 / 查 CA 钢印</text>
+  <text x="144" y="399" font-size="11.5" font-weight="700" fill="#16a34a" text-anchor="middle">全部通过 → 亮安全小锁🔒</text>
+
+  <rect x="58" y="424" width="172" height="82" rx="6" fill="#dcfce7" stroke="#4ade80"/>
+  <text x="144" y="446" font-size="12" font-weight="700" fill="#166534" text-anchor="middle">全程加密对话：</text>
+  <text x="144" y="466" font-size="11.5" fill="#14532d" text-anchor="middle">发出的密码和请求</text>
+  <text x="144" y="484" font-size="11.5" fill="#14532d" text-anchor="middle">在互联网上全是乱码，</text>
+  <text x="144" y="500" font-size="11.5" fill="#14532d" text-anchor="middle">中间 Wi-Fi 偷看不懂</text>
+
+  <!-- 中：反向代理 Nginx/Caddy -->
+  <rect x="378" y="278" width="244" height="244" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.8"/>
+  <text x="500" y="302" font-size="14" font-weight="700" fill="#92400e" text-anchor="middle">反向代理 (Nginx / Caddy)</text>
+  <text x="500" y="322" font-size="11.5" fill="#78350f" text-anchor="middle">① 启动时把 .pem 和 .key 读进内存</text>
+
+  <rect x="392" y="336" width="216" height="58" rx="6" fill="#ffffff" stroke="#fcd34d"/>
+  <text x="500" y="356" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">② 迎客亮证 + 用 .key 自证</text>
+  <text x="500" y="374" font-size="11.5" fill="#334155" text-anchor="middle">把 .pem 发给浏览器，并用私藏的</text>
+  <text x="500" y="389" font-size="11.5" fill="#334155" text-anchor="middle">.key 和浏览器商定“本次加密密钥”</text>
+
+  <rect x="392" y="408" width="216" height="100" rx="6" fill="#ffffff" stroke="#fcd34d"/>
+  <text x="500" y="428" font-size="12" font-weight="700" fill="#b45309" text-anchor="middle">④ 在门口统一拆加密 / 套加密</text>
+  <text x="500" y="448" font-size="11.5" fill="#334155" text-anchor="middle">• 收到加密请求 → 解密成明文转给屋里</text>
+  <text x="500" y="468" font-size="11.5" fill="#334155" text-anchor="middle">• 拿到明文网页 → 重新加密发给访客</text>
+  <text x="500" y="494" font-size="11" font-weight="600" fill="#92400e" text-anchor="middle">(屋里后端完全不用管 HTTPS！)</text>
+
+  <!-- 右：内部程序 web:3000 -->
+  <rect x="738" y="278" width="176" height="244" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="826" y="302" font-size="14" font-weight="700" fill="#047857" text-anchor="middle">屋里的网站程序</text>
+  <text x="826" y="322" font-size="11.5" fill="#065f46" text-anchor="middle">如 web:3000</text>
+
+  <rect x="750" y="376" width="152" height="96" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="826" y="400" font-size="12" font-weight="700" fill="#065f46" text-anchor="middle">只跑普通 HTTP 明文</text>
+  <text x="826" y="422" font-size="11.5" fill="#334155" text-anchor="middle">专心算网页内容，</text>
+  <text x="826" y="440" font-size="11.5" fill="#334155" text-anchor="middle">根本不用加载证书，</text>
+  <text x="826" y="458" font-size="11.5" fill="#334155" text-anchor="middle">也不用懂加密！</text>
+
+  <!-- 箭头：浏览器 <-> 反向代理 -->
+  <line x1="378" y1="358" x2="246" y2="358" stroke="#0284c7" stroke-width="2" marker-end="url(#harr)"/>
+  <text x="312" y="348" font-size="11" font-weight="700" fill="#0369a1" text-anchor="middle">② 发 .pem 证书</text>
+
+  <line x1="242" y1="390" x2="374" y2="390" stroke="#7c3aed" stroke-width="1.8" marker-end="url(#harr)" marker-start="url(#harr)"/>
+  <text x="312" y="381" font-size="11" font-weight="700" fill="#6d28d9" text-anchor="middle">③ 商定加密密钥</text>
+
+  <line x1="242" y1="458" x2="374" y2="458" stroke="#16a34a" stroke-width="2.2" marker-end="url(#harr)" marker-start="url(#harr)"/>
+  <text x="312" y="448" font-size="11" font-weight="700" fill="#15803d" text-anchor="middle">④ HTTPS 加密通信</text>
+
+  <!-- 箭头：反向代理 <-> 屋里 web:3000 -->
+  <line x1="622" y1="432" x2="734" y2="432" stroke="#475569" stroke-width="2" marker-end="url(#harr)" marker-start="url(#harr)"/>
+  <text x="680" y="420" font-size="11" font-weight="700" fill="#334155" text-anchor="middle">服务器内网</text>
+  <text x="680" y="448" font-size="11" fill="#475569" text-anchor="middle">普通 HTTP 明文</text>
+</svg>
