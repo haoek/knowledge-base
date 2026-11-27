@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+  <defs>
+    <marker id="arrow2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="shadow2" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+  </defs>
+
+  <rect width="960" height="520" rx="14" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="32" y="40" font-size="20" font-weight="700" fill="#0f172a">前后端运行位置对比：联网软件 vs 本地单机离线软件</text>
+  <rect x="832" y="18" width="96" height="28" rx="14" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="880" y="37" font-size="13" font-weight="600" fill="#0369a1" text-anchor="middle">教学示意</text>
+
+  <!-- 左栏：联网软件 -->
+  <rect x="32" y="64" width="434" height="368" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow2)"/>
+  <rect x="48" y="78" width="402" height="34" rx="8" fill="#eff6ff"/>
+  <text x="249" y="100" font-size="15" font-weight="700" fill="#1d4ed8" text-anchor="middle">一、联网软件（Web 网站 / 微信 / 抖音 / 飞书）</text>
+
+  <!-- 客户端框 -->
+  <rect x="52" y="128" width="394" height="84" rx="10" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="68" y="152" font-size="14" font-weight="700" fill="#0369a1">客户端（用户自己的设备：浏览器 / 手机 / 电脑）</text>
+  <text x="68" y="176" font-size="13" fill="#0f172a">运行：【前端】页面展示、按钮点击、表单输入</text>
+  <text x="68" y="198" font-size="12" fill="#475569">不存核心公共数据，也不做最终权限把关</text>
+
+  <!-- 双向网络箭头 -->
+  <line x1="249" y1="212" x2="249" y2="262" stroke="#475569" stroke-width="2" marker-end="url(#arrow2)" marker-start="url(#arrow2)"/>
+  <rect x="124" y="224" width="250" height="24" rx="12" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="249" y="241" font-size="12" font-weight="600" fill="#92400e" text-anchor="middle">互联网通信（Web API：HTTP + JSON）</text>
+
+  <!-- 服务端框 -->
+  <rect x="52" y="268" width="394" height="148" rx="10" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="68" y="292" font-size="14" font-weight="700" fill="#047857">服务端（厂商或你租的云服务器机房）</text>
+
+  <rect x="68" y="306" width="362" height="44" rx="8" fill="#ffffff" stroke="#6ee7b7"/>
+  <text x="82" y="325" font-size="13" font-weight="600" fill="#0f172a">运行：【后端服务】校验身份、算业务、调大模型</text>
+  <text x="82" y="342" font-size="11.5" fill="#475569">例：xiaohao-daily 的 apps/api 和 apps/worker</text>
+
+  <line x1="249" y1="350" x2="249" y2="366" stroke="#059669" stroke-width="1.6" marker-end="url(#arrow2)"/>
+
+  <rect x="68" y="368" width="362" height="36" rx="8" fill="#d1fae5" stroke="#34d399"/>
+  <text x="249" y="391" font-size="12.5" font-weight="600" fill="#065f46" text-anchor="middle">集中式数据库服务（PostgreSQL / MySQL）</text>
+
+  <!-- 右栏：单机离线软件 -->
+  <rect x="494" y="64" width="434" height="368" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" filter="url(#shadow2)"/>
+  <rect x="510" y="78" width="402" height="34" rx="8" fill="#f5f3ff"/>
+  <text x="711" y="100" font-size="15" font-weight="700" fill="#6d28d9" text-anchor="middle">二、不联网的单机 / 离线软件（Obsidian / 单机游戏）</text>
+
+  <!-- 全部在用户本地的大框 -->
+  <rect x="514" y="128" width="394" height="288" rx="10" fill="#faf5ff" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="530" y="152" font-size="14" font-weight="700" fill="#5b21b6">全部跑在用户自己的设备里（不需要远端服务器）</text>
+
+  <rect x="530" y="166" width="362" height="44" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="544" y="185" font-size="13" font-weight="600" fill="#0f172a">界面层（前端）：窗口、编辑器、按钮、菜单</text>
+  <text x="544" y="202" font-size="11.5" fill="#475569">例：Obsidian 看到的笔记界面</text>
+
+  <line x1="711" y1="210" x2="711" y2="226" stroke="#6d28d9" stroke-width="1.6" marker-end="url(#arrow2)"/>
+
+  <rect x="530" y="228" width="362" height="44" rx="8" fill="#ffffff" stroke="#c4b5fd"/>
+  <text x="544" y="247" font-size="13" font-weight="600" fill="#0f172a">本地核心逻辑（相当于本地后端）：读写、索引、计算</text>
+  <text x="544" y="264" font-size="11.5" fill="#475569">直接通过本地函数/系统 API 干活，不走互联网</text>
+
+  <line x1="711" y1="272" x2="711" y2="288" stroke="#6d28d9" stroke-width="1.6" marker-end="url(#arrow2)"/>
+
+  <rect x="530" y="290" width="362" height="114" rx="8" fill="#ede9fe" stroke="#8b5cf6"/>
+  <text x="544" y="311" font-size="13" font-weight="700" fill="#4c1d95">本地数据存储（3 种主流做法，无需装 MySQL）：</text>
+  <text x="544" y="334" font-size="12" fill="#1e293b">1. 嵌入式单文件数据库（SQLite）：整个库=1 个 .db 文件</text>
+  <text x="544" y="352" font-size="11.5" fill="#475569">   （如微信本地聊天记录、Chrome 书签、手机离线 App）</text>
+  <text x="544" y="372" font-size="12" fill="#1e293b">2. 直接存普通文件：.md / .json / 存档文件（如 Obsidian）</text>
+  <text x="544" y="392" font-size="12" fill="#1e293b">3. 浏览器本地库：IndexedDB / LocalStorage（离线网页工具）</text>
+
+  <!-- 底部易混淆提醒 -->
+  <rect x="32" y="448" width="896" height="52" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="1.5"/>
+  <text x="50" y="471" font-size="13" font-weight="700" fill="#c2410c">易混淆术语提醒：“单机/离线软件” ≠ “单体架构（Monolith）”</text>
+  <text x="50" y="490" font-size="12.5" fill="#7c2d12">不联网、全跑在用户设备里的叫【单机/离线软件】；行业说的【单体架构】指“联网的后端把所有功能写在一个服务里，不拆成微服务”。</text>
+</svg>
