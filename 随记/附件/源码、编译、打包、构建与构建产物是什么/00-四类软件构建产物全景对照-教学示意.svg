@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 650" width="980" height="650" font-family="Microsoft YaHei, PingFang SC, Segoe UI, sans-serif">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#475569"/>
+    </marker>
+    <filter id="sh" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.07"/>
+    </filter>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="980" height="650" rx="14" fill="#f8fafc"/>
+
+  <!-- 标题 -->
+  <text x="28" y="38" font-size="20" font-weight="700" fill="#0f172a">四类软件“源码 → 构建 → 产物”全景对照图</text>
+  <rect x="854" y="16" width="96" height="28" rx="14" fill="#e0f2fe" stroke="#38bdf8"/>
+  <text x="902" y="35" font-size="13" font-weight="600" fill="#0369a1" text-anchor="middle">教学示意</text>
+
+  <!-- 顶部统一总骨架 -->
+  <rect x="28" y="56" width="924" height="58" rx="10" fill="#0f172a" filter="url(#sh)"/>
+  <rect x="44" y="69" width="136" height="32" rx="6" fill="#334155"/>
+  <text x="112" y="90" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">源码 (给人看)</text>
+
+  <line x1="184" y1="85" x2="216" y2="85" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="222" y="65" width="460" height="40" rx="8" fill="#1e3a8a" stroke="#60a5fa"/>
+  <text x="452" y="83" font-size="13" font-weight="700" fill="#ffffff" text-anchor="middle">【构建 Build】整条加工流水线（按各平台需要执行）</text>
+  <text x="452" y="99" font-size="11.5" fill="#bfdbfe" text-anchor="middle">编译 Compile (翻语言)  +  打包 Bundle/Package (装零件/合文件)  +  压缩 / 签名</text>
+
+  <line x1="686" y1="85" x2="718" y2="85" stroke="#94a3b8" stroke-width="2" marker-end="url(#arr)"/>
+
+  <rect x="724" y="69" width="212" height="32" rx="6" fill="#10b981"/>
+  <text x="830" y="90" font-size="13" font-weight="700" fill="#052e16" text-anchor="middle">构建产物 (交给目标平台运行)</text>
+
+  <!-- 列头 -->
+  <rect x="28" y="128" width="174" height="30" rx="6" fill="#e2e8f0"/>
+  <text x="115" y="148" font-size="13" font-weight="700" fill="#1e293b" text-anchor="middle">软件类型 &amp; 运行平台</text>
+
+  <rect x="210" y="128" width="224" height="30" rx="6" fill="#eef2ff"/>
+  <text x="322" y="148" font-size="13" font-weight="700" fill="#3730a3" text-anchor="middle">编译 (Compile) 什么？</text>
+
+  <rect x="442" y="128" width="256" height="30" rx="6" fill="#e0f2fe"/>
+  <text x="570" y="148" font-size="13" font-weight="700" fill="#0369a1" text-anchor="middle">打包 (Bundle/Package) 什么？</text>
+
+  <rect x="706" y="128" width="246" height="30" rx="6" fill="#ecfdf5"/>
+  <text x="829" y="148" font-size="13" font-weight="700" fill="#047857" text-anchor="middle">构建产物最终长什么样？</text>
+
+  <!-- 行 1：Web 网页前端 -->
+  <rect x="28" y="166" width="924" height="90" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#sh)"/>
+  <rect x="38" y="176" width="156" height="70" rx="8" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="116" y="203" font-size="14" font-weight="700" fill="#1d4ed8" text-anchor="middle">1. Web 网页前端</text>
+  <text x="116" y="224" font-size="12" fill="#475569" text-anchor="middle">跑在：访客浏览器</text>
+  <text x="116" y="240" font-size="11" fill="#64748b" text-anchor="middle">(如 xiaohao-daily web)</text>
+
+  <text x="216" y="196" font-size="12.5" fill="#0f172a">把浏览器看不懂的语法翻译成</text>
+  <text x="216" y="215" font-size="12.5" fill="#0f172a">标准网页语言：</text>
+  <text x="216" y="236" font-size="12" fill="#4338ca">TS / JSX / Vue → 标准 JS / CSS</text>
+
+  <text x="448" y="196" font-size="12.5" fill="#0f172a">扫描依赖链 + 摇树扔掉无用代码，</text>
+  <text x="448" y="215" font-size="12.5" fill="#0f172a">把几十上百个碎文件合并成少数</text>
+  <text x="448" y="236" font-size="12" fill="#0369a1">几个压缩文件（减少网络请求）</text>
+
+  <rect x="712" y="176" width="230" height="70" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="724" y="198" font-size="13" font-weight="700" fill="#065f46">dist/ 文件夹（静态成品）</text>
+  <text x="724" y="218" font-size="12" fill="#334155">index.html + app.a3f8.js + CSS</text>
+  <text x="724" y="236" font-size="11" fill="#64748b">注：纯静态 portal 无需构建即成品</text>
+
+  <!-- 行 2：手机 App -->
+  <rect x="28" y="266" width="924" height="90" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#sh)"/>
+  <rect x="38" y="276" width="156" height="70" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="116" y="303" font-size="14" font-weight="700" fill="#b45309" text-anchor="middle">2. 手机 App</text>
+  <text x="116" y="324" font-size="12" fill="#475569" text-anchor="middle">跑在：安卓 / iOS 手机</text>
+  <text x="116" y="340" font-size="11" fill="#64748b" text-anchor="middle">(如微信 / 抖音 App)</text>
+
+  <text x="216" y="296" font-size="12.5" fill="#0f172a">把手机开发语言翻译成手机</text>
+  <text x="216" y="315" font-size="12.5" fill="#0f172a">芯片能执行的字节码 / 机器码：</text>
+  <text x="216" y="336" font-size="12" fill="#4338ca">Kotlin / Swift / Dart → 手机代码</text>
+
+  <text x="448" y="296" font-size="12.5" fill="#0f172a">把编译后代码 + 第三方 SDK +</text>
+  <text x="448" y="315" font-size="12.5" fill="#0f172a">App 图标/图片/权限清单封进</text>
+  <text x="448" y="336" font-size="12" fill="#0369a1">单个安装包，并盖开发者数字签名</text>
+
+  <rect x="712" y="276" width="230" height="70" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="724" y="298" font-size="13" font-weight="700" fill="#065f46">单个手机安装文件</text>
+  <text x="724" y="318" font-size="12" fill="#334155">安卓：.apk / .aab</text>
+  <text x="724" y="336" font-size="12" fill="#334155">苹果 iOS：.ipa</text>
+
+  <!-- 行 3：电脑桌面软件 -->
+  <rect x="28" y="366" width="924" height="90" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#sh)"/>
+  <rect x="38" y="376" width="156" height="70" rx="8" fill="#f5f3ff" stroke="#c4b5fd"/>
+  <text x="116" y="403" font-size="14" font-weight="700" fill="#6d28d9" text-anchor="middle">3. 电脑桌面软件</text>
+  <text x="116" y="424" font-size="12" fill="#475569" text-anchor="middle">跑在：Windows / macOS</text>
+  <text x="116" y="440" font-size="11" fill="#64748b" text-anchor="middle">(如 Obsidian / VS Code)</text>
+
+  <text x="216" y="396" font-size="12.5" fill="#0f172a">C++/Rust/C# 编译成电脑机器码；</text>
+  <text x="216" y="415" font-size="12.5" fill="#0f172a">Electron 类软件先编译网页前端</text>
+  <text x="216" y="436" font-size="12" fill="#4338ca">再与桌面底层壳子代码结合</text>
+
+  <text x="448" y="396" font-size="12.5" fill="#0f172a">把主程序 + 依赖库 (.dll) + 图标</text>
+  <text x="448" y="415" font-size="12.5" fill="#0f172a">(Electron 还会塞入精简浏览器内核)</text>
+  <text x="448" y="436" font-size="12" fill="#0369a1">封成绿色版或套上“安装向导壳”</text>
+
+  <rect x="712" y="376" width="230" height="70" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="724" y="398" font-size="13" font-weight="700" fill="#065f46">电脑安装包 / 可执行程序</text>
+  <text x="724" y="418" font-size="12" fill="#334155">Win：Setup.exe / .msi / 绿色 exe</text>
+  <text x="724" y="436" font-size="12" fill="#334155">Mac：.dmg / .app</text>
+
+  <!-- 行 4：服务端后端 -->
+  <rect x="28" y="466" width="924" height="114" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2" filter="url(#sh)"/>
+  <rect x="38" y="476" width="156" height="94" rx="8" fill="#ecfdf5" stroke="#6ee7b7"/>
+  <text x="116" y="505" font-size="14" font-weight="700" fill="#047857" text-anchor="middle">4. 服务端后端</text>
+  <text x="116" y="526" font-size="12" fill="#475569" text-anchor="middle">跑在：云服务器后台</text>
+  <text x="116" y="544" font-size="11" fill="#64748b" text-anchor="middle">(不画界面，提供 API)</text>
+  <text x="116" y="560" font-size="11" fill="#059669" text-anchor="middle">分编译型 / 解释型两派</text>
+
+  <text x="216" y="494" font-size="12" font-weight="700" fill="#0f172a">A. 编译型 (Go/Rust/Java)：</text>
+  <text x="216" y="512" font-size="12" fill="#4338ca">翻译成 Linux 机器码或字节码</text>
+  <text x="216" y="538" font-size="12" font-weight="700" fill="#0f172a">B. 解释型 (Python/Node 24)：</text>
+  <text x="216" y="556" font-size="12" fill="#64748b">无需编成机器码（旧 TS 编成 .js）</text>
+
+  <text x="448" y="494" font-size="12" font-weight="700" fill="#0f172a">A. 编译型：</text>
+  <text x="448" y="512" font-size="12" fill="#0369a1">把业务代码+依赖链接进 1 个成品</text>
+  <text x="448" y="538" font-size="12" font-weight="700" fill="#0f172a">B. 解释型：</text>
+  <text x="448" y="556" font-size="12" fill="#64748b">不合并文件，依赖装服务器硬盘</text>
+  <text x="448" y="571" font-size="11" fill="#64748b">(若用 Docker 则整包封成镜像)</text>
+
+  <rect x="712" y="476" width="230" height="94" rx="8" fill="#f0fdf4" stroke="#86efac"/>
+  <text x="724" y="496" font-size="12.5" font-weight="700" fill="#065f46">A. 单个可执行程序 / .jar</text>
+  <text x="724" y="513" font-size="11.5" fill="#334155">如 Go 的 server、Java 的 app.jar</text>
+  <text x="724" y="537" font-size="12.5" font-weight="700" fill="#065f46">B. 源码 + 依赖目录 / Docker镜像</text>
+  <text x="724" y="555" font-size="11.5" fill="#334155">如 xiaohao-daily 的 api / worker</text>
+
+  <!-- 底部核心总结 -->
+  <rect x="28" y="592" width="924" height="42" rx="10" fill="#fff7ed" stroke="#fb923c" stroke-width="1.4"/>
+  <text x="490" y="618" font-size="13" font-weight="700" fill="#9a3412" text-anchor="middle">一句话记住规律：大骨架全是“源码 → 编译/打包（构建）→ 产物”；最终跑在哪个平台，就决定了产物长成什么文件！</text>
+</svg>
