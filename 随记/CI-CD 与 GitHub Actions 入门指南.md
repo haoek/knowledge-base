@@ -242,14 +242,34 @@ jobs:
   - `Check that the page and assets can load`（1s）：运行冒烟测试，临时起 Python 本地服务并用 `curl` 逐个验证网页和图片能正常打开。
 - **排错操作**：一旦某次运行变红叉，直接点进带红叉的 Job → 展开带红叉的 Step → 复制最后十几行红色报错给 AI，就能快速定位修复。
 
-#### 4. 仓库设置里的 Secrets 保险箱、Pages 与 Environments 入口
+#### 4. 仓库设置里的 Secrets 保险箱、Variables、Pages、Environments 与分支保护
 
 ![personal-portal Secrets 与设置页](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/04-portal-secrets-保险箱设置页.png)
 
-一张图同时看清三个关键入口（位于仓库顶部 `Settings` 内）：
-- 左侧 **`Pages`**：就是 **GitHub Pages**（静态网页托管）的开关入口；
-- 左侧 **`Environments`**：可配置持续交付的“人工审批放行”环境；
-- 左侧当前高亮的 **`Secrets and variables → Actions`** + 右侧绿色 **`New repository secret`** 按钮：就是存放服务器 IP、用户名、SSH 私钥的安全保险箱（`This repository has no secrets` 表示目前尚未配置部署密钥）。
+一张图同时看清动手配 CD 前的 5 个核心安全与配置入口（位于仓库顶部 `Settings` 内）：
+- **顶部 `Secrets` vs `Variables` 标签**：
+  - **`Secrets`（机密保险箱）**：存泄露会出大事的敏感信息（SSH 私钥、密码、API Key、Webhook 密钥）。存完后**连你自己都再也看不到明文**（只能覆盖或删除），在 `.yml` 里用 `${{ secrets.xxx }}` 读取，日志里会自动打码成 `***`。
+  - **`Variables`（普通变量）**：存不敏感但可能常改的参数（如目标路径、域名、版本号），明文可见，在 `.yml` 里用 `${{ vars.xxx }}` 读取。
+- **中间 `Repository secrets` vs `Environment secrets`**：
+  - `Repository secrets` 整个仓库共用（个人小项目最常用）；
+  - `Environment secrets` 绑定到特定环境（如测试站 `staging` 和正式站 `production` 各用各的服务器 IP 和密钥，彻底隔离防发错机器）。
+- **左侧 `Environments`（持续交付的“人工审批闸门”）**：可新建 `production` 环境并勾选 `Required reviewers`（必填审批人选你自己）。在 `.yml` 的 `deploy:` 加上 `environment: production` 后，CI 跑完绿灯走到部署会自动暂停变黄，等你点 **`Review deployments → Approve and deploy`** 才真正发布！
+- **左侧 `Branches`（分支保护规则）**：可给 `main` 主干加锁，开启 `Require status checks to pass` 后，必须等指定 CI 全部变绿，GitHub 才允许把 PR 合并进 `main`。
+- **左侧 `Pages`**：GitHub Pages 静态托管开关入口（免费个人账号要求公开仓库）。
+
+#### 4.1 CD 怎么免密码安全连上云服务器？（SSH 专用部署密钥原理）
+
+![CD 自动部署安全原理：SSH 专用密钥对 + GitHub Secrets 保险箱](附件/CI-CD%20与%20GitHub%20Actions%20入门指南/08-CD部署SSH密钥与Secrets安全原理-教学示意.svg)
+
+标准一次性准备（绝不用登录密码，也绝不混用自己日常最高权限私钥）：
+```bash
+# 1. 生成一把“专门给 GitHub Actions 部署用的新钥匙对”（-N "" 表示不设口令，方便自动化）
+ssh-keygen -t ed25519 -C "github-actions-deploy" -f ~/.ssh/github_deploy_key -N ""
+# 生成两个文件：
+# - github_deploy_key.pub（公钥/锁芯）→ 追加进云服务器的 ~/.ssh/authorized_keys
+# - github_deploy_key    （私钥/钥匙）→ 复制全部文字，点绿色 New repository secret 存入 VPS_SSH_KEY
+```
+每次触发 CD 时，GitHub 把私钥安全注入临时电脑内存 → 临时电脑拿私钥连云服务器 22 端口 → 服务器拿公钥核对通过即免密放行 → 部署完成，临时电脑连同内存里的私钥瞬间销毁。哪天想停用或怀疑泄露，从服务器删掉那一行公钥立刻作废，完全不影响你平时 SSH 登录！
 
 #### 5. `xiaohao-daily` 的 Actions 列表页（其实也自带 CI！）
 
