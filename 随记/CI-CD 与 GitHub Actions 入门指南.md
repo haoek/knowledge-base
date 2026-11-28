@@ -298,35 +298,125 @@ ssh-keygen -t ed25519 -C "github-actions-deploy" -f ~/.ssh/github_deploy_key -N 
 
 ---
 
-### 六、实战参考模板（后续给两个项目加 CD 时可直接对照）
+### 六、实战 1：给 `personal-portal`（纯静态门户）配齐完整 CI + CD
 
-#### 1. 给 `personal-portal` 加上 CD（在同一个文件里用 `needs: check` 串起来）
+#### 1. 两条部署路线对比（选哪条？）
+
+| 对比项 | 路线 A：SSH + `rsync` 同步到腾讯云服务器（推荐） | 路线 B：部署到 GitHub Pages |
+|---|---|---|
+| **是否需要公开仓库** | ❌ 不需要，私有仓库完全免费 | ✅ 免费个人账号要求仓库改为 **Public（公开）** |
+| **国内访问速度** | 极快、稳定（走你自己的腾讯云服务器与域名） | 海外线路，国内偶尔偏慢 |
+| **服务器/证书维护** | 和 `xiaohao-daily` 共用一台服务器与 Caddy 统一管 HTTPS | 零服务器运维，GitHub 自动配免费 HTTPS |
+| **需要配什么** | 一次性配 4 个 Secrets（SSH 密钥/IP/用户名/目录） | `Settings → Pages` 将 Source 选为 `GitHub Actions` |
+
+#### 2. 路线 A 完整配置（在现有 `portal-ci.yml` 上升级：补防 `localhost` 检查 + 接上 `deploy`）
 
 ```yaml
-# 在原有 check 任务通过后，再通过 SSH + rsync 把静态文件同步到你的云服务器
-  deploy:
-    needs: check            # 必须等上面的 check 质检绿灯通过才执行
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+name: Portal CI & Deploy
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:        # 顺手加上手动按钮，方便随时在网页点一下重发
+
+permissions:
+  contents: read
+
+jobs:
+  # ===== 工段 1（CI）：语法检查 + 防 localhost 误发 + 冒烟测试 =====
+  check:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - name: 同步静态文件到云服务器
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: 检查 JS 语法
+        run: |
+          node --check entries.js
+          node --check main.js
+      # 防止把本机联调用的 http://localhost:3000 误发到公网！
+      - name: 检查是否残留 localhost 调试地址
+        run: |
+          if grep -q "localhost:" entries.js; then
+            echo "错误：entries.js 残留本地 localhost 链接，发布前请改成公网地址！"
+            exit 1
+          fi
+      - name: 页面与静态资源冒烟测试
+        run: |
+          python3 -m http.server 4173 --bind 127.0.0.1 > "$RUNNER_TEMP/portal-http.log" 2>&1 &
+          server_pid=$!
+          trap 'kill "$server_pid"' EXIT
+          for path in "" styles.css main.js entries.js assets/blue-door.webp; do
+            curl --fail --silent --show-error --output /dev/null \
+              --retry 5 --retry-connrefused "http://127.0.0.1:4173/$path"
+          done
+
+  # ===== 工段 2（CD）：只有 check 全绿、且是 push 到 main（或手动触发）才部署 =====
+  deploy:
+    needs: check
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      # deploy 是全新的临时电脑，必须重新拉一次代码
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: 通过 SSH + rsync 增量同步静态文件到云服务器
         env:
-          VPS_HOST: ${{ secrets.VPS_HOST }}         # 服务器 IP
-          VPS_USER: ${{ secrets.VPS_USER }}         # 登录用户名
-          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}   # 专用部署私钥
-          TARGET_DIR: ${{ secrets.PORTAL_DIR }}     # 服务器门户目录
+          VPS_HOST: ${{ secrets.VPS_HOST }}         # 云服务器公网 IP
+          VPS_USER: ${{ secrets.VPS_USER }}         # 登录用户名（如 ubuntu）
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}   # 专用部署 SSH 私钥
+          TARGET_DIR: ${{ secrets.PORTAL_DIR }}     # 服务器门户目录（如 /var/www/portal）
         run: |
           mkdir -p ~/.ssh
           echo "$VPS_SSH_KEY" > ~/.ssh/id_deploy
+          # 必须改权限为 600（仅本人可读写），否则 Linux SSH 会嫌权限太松直接拒连！
           chmod 600 ~/.ssh/id_deploy
+          # rsync = 智能增量同步工具：-a 保持属性、-v 打印清单、-z 压缩传输、--delete 清理旧删文件
+          # --exclude 排除工程文件，防止把 .git 历史或 AGENTS.md 传进公网网页目录
           rsync -avz --delete \
             -e "ssh -i ~/.ssh/id_deploy -o StrictHostKeyChecking=accept-new" \
             --exclude='.git/' --exclude='.github/' --exclude='AGENTS.md' \
             ./ "$VPS_USER@$VPS_HOST:$TARGET_DIR/"
 ```
 
-#### 2. 给 `xiaohao-daily` 加安全可控的手动部署（持续交付）
+#### 3. 路线 B 参考（如果选择公开仓库部署到 GitHub Pages）
+
+只需在仓库 `Settings → Pages` 把 Build and deployment 的 Source 改成 **`GitHub Actions`**，并给顶部加 `pages: write` / `id-token: write` 权限，把 `deploy` 换成官方现成插件即可（不用配任何 SSH 和 Secrets）：
+
+```yaml
+  deploy:
+    needs: check
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch'
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: '.'        # 纯静态项目直接上传根目录（若需构建的前端则填 './dist'）
+      - id: deployment
+        uses: actions/deploy-pages@v4
+```
+
+#### 4. 亲手落地 `personal-portal`（路线 A）5 步操作清单
+1. 本地 `portal` 目录先执行 `git pull`，把 GitHub 远端已有的 `portal-ci.yml` 同步到本地；
+2. 云服务器建好静态目录（如 `/var/www/portal`），并在 Caddy/Nginx 配好门户域名指向它；
+3. 生成部署专用 SSH 密钥对，把 `.pub` 公钥追加到服务器 `~/.ssh/authorized_keys`；
+4. 在 GitHub `haoek/personal-portal` 的 `Settings → Secrets and variables → Actions` 填入 `VPS_HOST`、`VPS_USER`、`VPS_SSH_KEY`、`PORTAL_DIR`；
+5. 提交更新后的 `.github/workflows/portal-ci.yml` 并 `git push`，去 Actions 页看 `check ──► deploy` 双绿勾跑通，刷新门户网页验收！
+
+---
+
+### 七、实战 2：给 `xiaohao-daily` 加安全可控的手动部署（持续交付）
 
 ```yaml
 name: Deploy Xiaohao Daily (Manual)
