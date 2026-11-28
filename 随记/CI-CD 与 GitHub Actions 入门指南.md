@@ -416,7 +416,24 @@ jobs:
 
 ---
 
-### 七、实战 2：给 `xiaohao-daily` 加安全可控的手动部署（持续交付）
+### 七、实战 2：看透 `xiaohao-daily` 复杂 CI，并掌握全栈 Docker 项目的安全 CD 与回滚
+
+#### 1. `xiaohao-daily/.github/workflows/check.yml` 里的 4 招进阶高阶写法
+相比 `personal-portal` 的 31 行轻量 CI，全栈项目 `check.yml`（124 行）多用了 4 个大厂级实用技巧：
+1. **`concurrency`（防重复浪费额度）**：写上 `cancel-in-progress: true`，短时间连续 `push` 两次时自动取消旧的那次，省下 6 分钟私有仓库免费额度。
+2. **`services: postgres`（顺手起临时测试数据库）**：在临时电脑旁边自动起一个全新的 `postgres:17-alpine` 容器供测试用，跑完随临时机销毁，绝不碰线上真实数据库。
+3. **关闭烧钱外部开关**：测试环境变量里显式把 `COLLECT_ENABLED: "false"`、`MODEL_CALLS_ENABLED: "false"`，保证 CI 测试绝不消耗真实大模型费用。
+4. **`if: failure()`（失败自动保留排错现场）**：平时成功不刷屏，只有某一步报错时才执行 `docker compose logs --tail 80` 或 `tail -n 60` 打印最后几十行日志方便定位。
+
+#### 2. 全栈 Docker 项目的 2 种 CD 部署路线对比
+
+| 对比项 | 方案 1：SSH 通知服务器本机 `build`（入门首选） | 方案 2：GitHub 打好镜像推 GHCR → 服务器只 `pull`（进阶标准） |
+|---|---|---|
+| **打包在哪干** | 在你自己的云服务器上跑 `docker compose build` | 在内存 16G 的 GitHub 临时电脑上 `docker build` 并推到镜像仓库（如 GHCR） |
+| **配置难度** | 简单，不需要配置镜像仓库登录与版本标签 | 略多几步（需配镜像仓库权限、改 `docker-compose.yml` 指向远端镜像） |
+| **对云服务器要求** | 建议内存 ≥ 4GB（低配 2G 机容易构建卡顿） | 2G 小内存服务器也能飞快上线、不吃本机 CPU |
+
+#### 3. 方案 1 完整安全部署脚本（持续交付：手动输入 `deploy` 确认 + 6 步安全顺序 + 上线冒烟验活）
 
 ```yaml
 name: Deploy Xiaohao Daily (Manual)
@@ -432,30 +449,50 @@ on:
 
 jobs:
   deploy:
+    # 防止手滑误点：没输入 deploy 就直接跳过
     if: ${{ inputs.confirm == 'deploy' }}
     runs-on: ubuntu-latest
     steps:
-      - name: 通过 SSH 登录服务器按 docs/deploy.md 安全顺序更新
+      - name: 通过 SSH 登录服务器按安全顺序更新并验活
         env:
           VPS_HOST: ${{ secrets.VPS_HOST }}
           VPS_USER: ${{ secrets.VPS_USER }}
           VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
           APP_DIR: ${{ secrets.DAILY_APP_DIR }}
+          SITE_URL: ${{ secrets.DAILY_SITE_URL }}   # 如 https://ai-test.xiaohaoxek.com
         run: |
           mkdir -p ~/.ssh
           echo "$VPS_SSH_KEY" > ~/.ssh/id_deploy
           chmod 600 ~/.ssh/id_deploy
+
+          # set -e：任何一步报错立刻中止，绝不带着坏状态往下跑！
           ssh -i ~/.ssh/id_deploy -o StrictHostKeyChecking=accept-new "$VPS_USER@$VPS_HOST" "
             set -e
             cd '$APP_DIR'
+            # 1. 先备份线上数据库（出事的救命后悔药）
             mkdir -p backups
             docker compose exec -T db pg_dump -U aihot aihot > backups/pre-deploy-\$(date +%Y%m%d-%H%M%S).sql
+            # 2. 拉取最新代码（服务器本地 .env 始终不动）
             git pull origin main
+            # 3. 提前构建新镜像（此时旧网站仍在正常服务，不影响访客）
             docker compose build
+            # 4. 迁移前先停旧的 api/worker/web（让 worker 收尾付费模型调用，避免旧代码与新表结构打架）
             docker compose stop api worker web
+            # 5. 执行增量数据库迁移，只有迁移成功才启动新版容器
             docker compose run --rm setup && docker compose --profile https up -d
           "
+
+          # 6. 上线后冒烟验活：隔几秒访问线上健康检查接口，确认真的活着！
+          sleep 5
+          curl --fail --silent --show-error --retry 5 --retry-delay 3 "$SITE_URL/api/health"
 ```
+
+#### 4. 万一上线后发现严重 Bug：怎么快速回滚（Rollback）？
+
+1. **纯改代码/页面、没动数据库表结构（占 90% 情况）**：
+   - **最稳妥做法**：在 GitHub 上对那次出问题的 PR/Commit 点 **`Revert`**（生成一笔“撤销提交”推回 `main`），等 CI 变绿后再点一次 `Deploy` 重新发布；或紧急时 SSH 上服务器切回上一个好版本再重启容器。
+2. **本次更新动了数据库迁移（涉及删表/改列等破坏性变更）**：
+   - 先停掉新版 `api / worker / web` → 用第 1 步刚备份的 `backups/pre-deploy-xxx.sql` 恢复数据库 → 切回旧代码/旧镜像重新 `docker compose up -d` 满血复活。
 
 ## 易混淆 / 关键点
 
