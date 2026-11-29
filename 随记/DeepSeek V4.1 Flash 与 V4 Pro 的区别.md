@@ -95,6 +95,7 @@ created: 2026-11-30
 - 官方联网工具文档：<https://api-docs.deepseek.com/zh-cn/guides/web_tools/>
 - 官方“全家桶 API”公告：<https://api-docs.deepseek.com/zh-cn/news/news261113/>
 - 第三方对比（含基准与价格，注意时效）：<https://deepseek-usa.ai/models/deepseek-v4-flash-vs-pro/>
+- 第三方基准汇总（V4.1 vs V4，注意厂商自报）：<https://www.morphllm.com/deepseek-v4-1>
 - 第三方模型对比（2026 年 11 月）：<https://benchlm.ai/providers/deepseek>
 
 > 时效提醒：模型版本、价格和基准排名变化很快，本文是 2026-11-30 的快照；三个月后使用前请先核对官方价格页。
