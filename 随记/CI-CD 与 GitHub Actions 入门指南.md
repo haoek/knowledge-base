@@ -420,10 +420,21 @@ jobs:
 
 #### 1. `xiaohao-daily/.github/workflows/check.yml` 里的 4 招进阶高阶写法
 相比 `personal-portal` 的 31 行轻量 CI，全栈项目 `check.yml`（124 行）多用了 4 个大厂级实用技巧：
-1. **`concurrency`（防重复浪费额度）**：写上 `cancel-in-progress: true`，短时间连续 `push` 两次时自动取消旧的那次，省下 6 分钟私有仓库免费额度。
+1. **`concurrency`（按分组防重复跑）**：写上 `group: check-${{ github.event.pull_request.number || github.ref }}` 和 `cancel-in-progress: true`。**它只认分组名（分支/PR 号），不认账号**：
+   - 不同人或不同分支先后合并到同一个 `main` 分支时，分组名相同，后一次（包含全部最新改动）会自动取消前一次旧运行，省额度；
+   - 推送到两个不同开发分支（如 `feat-a` 和 `feat-b`）或两个不同 PR 时，分组名不同，互不干扰、各自跑完。
+   - **安全红线**：`cancel-in-progress: true` **只能用在 CI 质检，绝不要用在 CD 部署任务上**（部署到停容器/跑迁移一半时被强行掐断会让线上卡在半死状态；CD 部署应设 `cancel-in-progress: false` 排队等前一次做完）。
 2. **`services: postgres`（顺手起临时测试数据库）**：在临时电脑旁边自动起一个全新的 `postgres:17-alpine` 容器供测试用，跑完随临时机销毁，绝不碰线上真实数据库。
 3. **关闭烧钱外部开关**：测试环境变量里显式把 `COLLECT_ENABLED: "false"`、`MODEL_CALLS_ENABLED: "false"`，保证 CI 测试绝不消耗真实大模型费用。
 4. **`if: failure()`（失败自动保留排错现场）**：平时成功不刷屏，只有某一步报错时才执行 `docker compose logs --tail 80` 或 `tail -n 60` 打印最后几十行日志方便定位。
+
+> [!NOTE] 一个项目在 CI 里要做哪些检查？是固定的还是自己定的？
+> **骨架是行业通用的“4 层安检模板”，具体跑哪几层完全由开发者按项目大小自己挑着写**：
+> 1. **格式与语法检查**（秒级）：如 `node --check`、ESLint、Prettier；
+> 2. **静态类型检查**（秒～几十秒）：如 TypeScript `npm run typecheck`；
+> 3. **自动化测试**（几十秒～几分钟）：单元测试、Playwright 端到端测试；
+> 4. **试构建打包 + 冒烟测试**：如 `npm run build`、`docker compose build`、`/api/health` 验活；
+> 此外还可按项目特点加专属规则（如 `xiaohao-daily` 的迁移锁表检查、`portal` 的防残留 `localhost:` 检查）。小项目只需挑 1～2 层（10 秒搞定），大项目则 4 层全上。
 
 #### 2. 全栈 Docker 项目的 2 种 CD 部署路线对比
 
