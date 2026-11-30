@@ -14,7 +14,7 @@
 
 - 纯网络通信原理（IP/DNS/NAT、协议机制、VPN、内网穿透、网关概念）→ 归 `../计算机网络/`。
 - 源码编译打包、环境变量/`.env` 原理、Node.js 运行时、前后端与微服务架构设计 → 归 `../软件开发基础/`。
-- 围绕 DeepSeek Harness 仓库的成体系课程笔记 → 归 `../deepseek_harness_study/`。
+- 围绕 DeepSeek Harness 仓库的成体系课程笔记 → 归 `../开源项目拆解/deepseek_harness_study/`。
 
 ## 新建还是并入（查重后的粒度判断）
 

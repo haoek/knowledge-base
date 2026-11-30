@@ -24,9 +24,8 @@
 
 | 子库目录 | 学习方向 | 内容归属与学习方式 | 阅读入口 |
 |---|---|---|---|
-| `magpie/` | 系统学习 Magpie | 结合截图按页面学功能、选项、配置与使用问题 | [子库规则](magpie/AGENTS.md)、[Magpie 总览](magpie/Magpie%20总览.md) |
+| `开源项目拆解/` | 开源项目拆解与学习 | 统一收录 GitHub 等开源项目学习笔记（一项目一目录，含 `AIHOT/`、`magpie/`、`deepseek_harness_study/`） | [子库规则与项目索引](开源项目拆解/AGENTS.md) |
 | `AI研发流程会议整理/` | 公司 AI 研发流水线培训 | 架构、规范、测试、协作与治理；按板块整理多轮交流后的完整知识 | [子库规则](AI研发流程会议整理/AGENTS.md)、[培训总览](AI研发流程会议整理/00-总览-培训讲了什么.md) |
-| `deepseek_harness_study/` | 以 DeepSeek Harness 仓库学工程规范 | 仓库结构、AI 规则、文档、配置、测试、CI/CD、Git 协作与 AI 管理；这里是笔记库而非源码库 | [子库规则](deepseek_harness_study/AGENTS.md)、[使用说明](deepseek_harness_study/README.md)、[学习导航](deepseek_harness_study/00-学习导航与进度.md) |
 | `个人网站开发/` | 个人网站建站技术笔记 | 记录建站中学到且可复用到其他项目的通用技术知识（写入前须经主人明确同意） | [子库规则](个人网站开发/AGENTS.md) |
 
 - **归属与读取**：写入或搜索前，先对照上表并读对应子库的 `AGENTS.md`（确认“收什么 / 不收什么”），不凭关键词机械分类，也不无差别遍历全库；问“之前记没记过”时先搜对应子库再答。

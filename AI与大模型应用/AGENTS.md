@@ -11,7 +11,7 @@
 
 ## 边界排除（不收什么、该去哪）
 
-- 特定工具或课程的独立专题库：Magpie 归 `../magpie/`，DeepSeek Harness 课程归 `../deepseek_harness_study/`，公司 AI 研发流水线培训归 `../AI研发流程会议整理/`。
+- 特定工具或课程的独立专题库：开源项目拆解（如 Magpie、DeepSeek Harness、AIHOT）统一归 `../开源项目拆解/`，公司 AI 研发流水线培训归 `../AI研发流程会议整理/`。
 - 偏知识库理念与笔记工具形态（Wiki、LLM-Wiki、Obsidian/Markdown 工具链）→ 归 `../知识管理与工具/`。
 - 通用软件开发与系统架构概念 → 归 `../软件开发基础/`。
 
