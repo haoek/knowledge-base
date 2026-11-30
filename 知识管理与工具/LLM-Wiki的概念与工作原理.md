@@ -561,7 +561,6 @@ flowchart TD
 ## 相关笔记
 
 - [[Wiki 是什么]]　Wiki 页面与 Obsidian 双链的基础。
-- [[Google Drive 中名字以 .md 结尾的 Google 文档与 Markdown 文件的区别]]　归档时如何确认读到的是原始 Markdown。
 
 ## 随附原图
 
