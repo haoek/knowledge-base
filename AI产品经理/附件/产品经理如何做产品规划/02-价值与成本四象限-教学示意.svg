@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" font-size="15" role="img" aria-labelledby="priority-title priority-description">
+    <title id="priority-title">用价值和成本给需求排优先级（教学示意）</title>
+    <desc id="priority-description">价值从下往上升高，成本从左往右升高。补充课程信息优先做，跨系统修支付分期做，改收藏按钮样式有余量再做，高投入低收益的需求暂缓。</desc>
+    <rect width="360" height="240" rx="8" fill="#f8fafc"/>
+      <g class="axis" fill="#33465b">
+    <text x="112" y="22" text-anchor="middle">低成本</text>
+      <text x="270" y="22" text-anchor="middle">高成本</text>
+      <text x="5" y="77">高</text>
+      <text x="5" y="97">价</text>
+      <text x="5" y="117">值</text>
+      <text x="5" y="171">低</text>
+      <text x="5" y="191">价</text>
+      <text x="5" y="211">值</text>
+    </g>
+    <path class="matrix-fill" fill="#ecf1f7" d="M34 37 H348 V225 H34 Z" />
+    <path class="priority-fill" fill="#dceafb" d="M34 37 H191 V131 H34 Z" />
+    <path class="grid" fill="none" stroke="#a4b3c4" d="M34 37 H348 V225 H34 Z M191 37 V225 M34 131 H348" />
+    <g class="action" fill="#17283c" font-weight="700" text-anchor="middle">
+      <text x="112" y="79">优先做</text>
+      <text x="270" y="79">评估后分期做</text>
+      <text x="112" y="174">有余量再做</text>
+      <text x="270" y="174">暂缓或放弃</text>
+    </g>
+    <g class="example" fill="#33465b" text-anchor="middle">
+      <text x="112" y="102">补充课程信息</text>
+      <text x="270" y="102">跨系统修支付</text>
+      <text x="112" y="197">改收藏按钮样式</text>
+      <text x="270" y="197">高投入、低收益</text>
+    </g>
+    <text x="348" y="236" text-anchor="end" font-size="9" fill="#475569">教学示意</text>
+</svg>

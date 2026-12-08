@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 490" role="img" aria-labelledby="title desc">
+  <title id="title">在线教育平台的产品路线图（教学示意）</title>
+  <desc id="desc">先让基础功能可用，再改善体验，最后推动持续使用和复购。若第一阶段用户依然大量流失，先查明原因、调整投入，再回到基础阶段验证。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#475569"/>
+    </marker>
+    <marker id="return-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 Z" fill="#9a4c18"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="740" height="490" rx="12" fill="#f8fafc"/>
+  <g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif" fill="#17283c">
+    <text x="30" y="36" font-size="23" font-weight="700">在线教育平台的产品路线图</text>
+    <text x="710" y="35" text-anchor="end" font-size="14" fill="#475569">教学示意</text>
+    <g fill="#eaf2fd" stroke="#9eb8d5">
+      <rect x="30" y="60" width="380" height="84" rx="9"/>
+      <rect x="30" y="221" width="380" height="84" rx="9"/>
+      <rect x="30" y="382" width="380" height="84" rx="9"/>
+    </g>
+    <g font-size="21" font-weight="700">
+      <text x="50" y="93">先让平台可用</text>
+      <text x="50" y="254">再改善体验</text>
+      <text x="50" y="415">推动持续使用和复购</text>
+    </g>
+    <g font-size="16" fill="#33465b">
+      <text x="50" y="120">课程展示、注册、购买、基础学习</text>
+      <text x="50" y="281">学习进度、课程提醒、用户评价</text>
+      <text x="50" y="442">推荐、会员、活动、召回</text>
+    </g>
+    <g fill="none" stroke="#475569" stroke-width="2" marker-end="url(#arrow)">
+      <path d="M137 144 V219"/>
+      <path d="M137 305 V380"/>
+    </g>
+    <g font-size="16" fill="#33465b">
+      <text x="154" y="187">基础流程符合预期</text>
+      <text x="154" y="349">购买和学习体验稳定</text>
+    </g>
+    <rect x="471" y="221" width="239" height="84" rx="9" fill="#fff2df" stroke="#d39962"/>
+    <text x="590" y="254" text-anchor="middle" font-size="19" font-weight="700">查清基础流程的流失原因</text>
+    <text x="590" y="281" text-anchor="middle" font-size="16" fill="#78350f">根据原因调整投入</text>
+    <g fill="none" stroke="#9a4c18" stroke-width="2" marker-end="url(#return-arrow)">
+      <path d="M410 123 H525 V219"/>
+      <path d="M655 221 V81 H412" stroke-dasharray="5 4"/>
+    </g>
+    <g font-size="15" fill="#78350f">
+      <text x="544" y="154">用户仍大量流失</text>
+      <text x="528" y="68">回到基础阶段验证</text>
+    </g>
+  </g>
+</svg>
