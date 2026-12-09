@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 488" width="720" height="488" role="img" aria-labelledby="title desc">
+<title id="title">用 GRAI 把业绩差距追到可验证的原因（教学示意）</title>
+<desc id="desc">用目标和结果看差距，以业绩未达标为例，追问价格、成本和用料，再验证卖点传达和客户定位两个假设。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#4b6480"/></marker>
+  <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#95511d"/></marker>
+</defs>
+<rect width="720" height="488" rx="16" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="24" y="39" text-anchor="start" font-size="27" font-weight="700" fill="#173452">用 GRAI 把业绩差距追到可验证的原因</text>
+<text x="696" y="37" text-anchor="end" font-size="15" font-weight="400" fill="#566579">教学示意</text>
+<rect x="26" y="65" width="307" height="81" rx="13" fill="#eef4fd" stroke="#b8cbe5"/>
+<text x="43" y="94" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">G  目标</text>
+<text x="43" y="121" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">原来定了什么？</text>
+<rect x="387" y="65" width="307" height="81" rx="13" fill="#eef4fd" stroke="#b8cbe5"/>
+<text x="404" y="94" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">R  结果</text>
+<text x="404" y="121" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">实际做到了多少？</text>
+<path d="M335 106 H384" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M540 147 V173" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="26" y="176" width="668" height="107" rx="13" fill="#f0f4fb" stroke="#b4c7df"/>
+<text x="43" y="205" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">A  分析差距</text>
+<text x="43" y="232" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">业绩未达标 → 价格偏高 → 成本偏高</text>
+<text x="43" y="256" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">→ 采购用料有差别 → 自家产品可能更耐用</text>
+<path d="M360 283 V312" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="26" y="314" width="668" height="84" rx="13" fill="#eaf6ee" stroke="#b0cbb9"/>
+<text x="43" y="343" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">I  提炼洞察</text>
+<text x="43" y="370" text-anchor="start" font-size="21" font-weight="400" fill="#34465a">耐用性只有被目标客户理解并重视，才可能支撑溢价。</text>
+<text x="43" y="429" text-anchor="start" font-size="19" font-weight="400" fill="#34465a">验证方向一  客户是否理解耐用的好处？</text>
+<text x="43" y="456" text-anchor="start" font-size="19" font-weight="400" fill="#34465a">验证方向二  是否在向看重耐用的人销售？</text>
+</g>
+</svg>
