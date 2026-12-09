@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 432" width="720" height="432" role="img" aria-labelledby="title desc">
+<title id="title">用 KISS 决定下一轮做什么（教学示意）</title>
+<desc id="desc">继续有效动作，微调方向正确的动作，停止错误或优先级低的动作，腾出资源后启动一项能验证的尝试，下轮看结果。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#4b6480"/></marker>
+  <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#95511d"/></marker>
+</defs>
+<rect width="720" height="432" rx="16" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="24" y="39" text-anchor="start" font-size="27" font-weight="700" fill="#173452">用 KISS 决定下一轮做什么</text>
+<text x="696" y="37" text-anchor="end" font-size="15" font-weight="400" fill="#566579">教学示意</text>
+<rect x="26" y="65" width="317" height="89" rx="13" fill="#eaf6ee" stroke="#a9c9b4"/>
+<text x="43" y="94" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">Keep   保留</text>
+<text x="43" y="121" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">已经有效，继续做</text>
+<rect x="377" y="65" width="317" height="89" rx="13" fill="#edf4fd" stroke="#b3c9e4"/>
+<text x="394" y="94" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">Improve   改进</text>
+<text x="394" y="121" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">方向对，微调细节</text>
+<rect x="26" y="185" width="317" height="89" rx="13" fill="#fff3e2" stroke="#dab788"/>
+<text x="43" y="214" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">Stop   停止</text>
+<text x="43" y="241" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">无效或优先级低，腾出资源</text>
+<rect x="377" y="185" width="317" height="89" rx="13" fill="#edf4fd" stroke="#b3c9e4"/>
+<text x="394" y="214" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">Start   启动</text>
+<text x="394" y="241" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">带着假设做一个新尝试</text>
+<path d="M344 232 H374" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M535 275 V303" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<rect x="26" y="307" width="668" height="99" rx="13" fill="#f0f4fb" stroke="#b4c7df"/>
+<text x="43" y="336" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">下一轮复盘看尝试结果</text>
+<text x="43" y="363" text-anchor="start" font-size="18" font-weight="400" fill="#34465a">有效就保留，方向对就改进，证据显示无效就停。</text>
+<text x="43" y="387" text-anchor="start" font-size="18" font-weight="400" fill="#34465a">如果连续几轮缺少有效动作，用 GRAI 查目标、差距和原因。</text>
+</g>
+</svg>
