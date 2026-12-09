@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 398" width="720" height="398" role="img" aria-labelledby="title desc">
+<title id="title">SMART 目标怎么拆，怎么查（教学示意）</title>
+<desc id="desc">先用相关性确认大方向，用具体性拆到阶段和行动，再补指标、资源和截止时间。检查每天的行动有没有推进上一级目标。</desc>
+<defs>
+  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#4b6480"/></marker>
+  <marker id="return" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#95511d"/></marker>
+</defs>
+<rect width="720" height="398" rx="16" fill="#f8fafc"/>
+<g font-family="Microsoft YaHei, PingFang SC, Noto Sans CJK SC, sans-serif">
+<text x="24" y="39" text-anchor="start" font-size="27" font-weight="700" fill="#173452">SMART 目标怎么拆，怎么查</text>
+<text x="696" y="37" text-anchor="end" font-size="15" font-weight="400" fill="#566579">教学示意</text>
+<rect x="26" y="65" width="309" height="77" rx="13" fill="#eef4fd" stroke="#b8cbe5"/>
+<text x="43" y="94" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">年度方向</text>
+<text x="43" y="121" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">先确认这个目标服务什么</text>
+<rect x="26" y="172" width="309" height="77" rx="13" fill="#eef4fd" stroke="#b8cbe5"/>
+<text x="43" y="201" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">月度目标</text>
+<text x="43" y="228" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">把大目标拆成阶段结果</text>
+<rect x="26" y="279" width="309" height="77" rx="13" fill="#eef4fd" stroke="#b8cbe5"/>
+<text x="43" y="308" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">当天行动</text>
+<text x="43" y="335" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">写清做什么和交付什么</text>
+<path d="M70 142 V169" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<path d="M70 249 V276" fill="none" stroke="#4b6480" stroke-width="2.4" marker-end="url(#arrow)"/>
+<text x="85" y="164" text-anchor="start" font-size="16" font-weight="400" fill="#34465a">S 向下拆具体</text>
+<text x="85" y="271" text-anchor="start" font-size="16" font-weight="400" fill="#34465a">S 向下拆具体</text>
+<path d="M335 318 H354 V103 H337" fill="none" stroke="#95511d" stroke-width="2.4" stroke-dasharray="6 4" marker-end="url(#return)"/>
+<rect x="380" y="86" width="312" height="92" rx="13" fill="#fff3e2" stroke="#dcb78c"/>
+<text x="397" y="115" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">R  检查相关性</text>
+<text x="397" y="142" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">每天做的事是否在推进</text>
+<text x="397" y="166" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">月度和年度目标？</text>
+<rect x="380" y="208" width="312" height="148" rx="13" fill="#eef8f4" stroke="#b1d1c3"/>
+<text x="397" y="237" text-anchor="start" font-size="22" font-weight="700" fill="#19334d">补齐三个条件</text>
+<text x="397" y="264" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">M   拿什么数字验收？</text>
+<text x="397" y="288" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">A   有什么证据和资源？</text>
+<text x="397" y="312" text-anchor="start" font-size="20" font-weight="400" fill="#34465a">T   何时检查和交付？</text>
+</g>
+</svg>
